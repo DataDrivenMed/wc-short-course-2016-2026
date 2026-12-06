@@ -1,0 +1,35 @@
+event_name,gender_label,distance,distance_tier,stroke_label,winner_2016,nation_2016,t16_gold,winner_2026,nation_2026,t26_gold,gold_gain_pct,median_gain_pct,eighth_gain_pct,t16_gold_place_in_2026,still_wins_gold,still_medals,misses_podium,outside_top8
+Men 50m Freestyle,Men,50,Sprint (50-100m),Freestyle,Jesse PUTS,NED,21.1,Cameron MCEVOY,AUS,20.12,4.645,3.171,2.749,9,False,False,True,True
+Women 100m Freestyle,Women,100,Sprint (50-100m),Freestyle,Brittany ELMSLIE,AUS,51.81,Kate DOUGLASS,USA,49.47,4.517,2.133,2.275,9,False,False,True,True
+Women 50m Freestyle,Women,50,Sprint (50-100m),Freestyle,Ranomi KROMOWIDJOJO,NED,23.6,Kate DOUGLASS,USA,22.57,4.364,2.519,2.941,6,False,False,True,False
+Men 200m IM,Men,200,Middle (200m),IM,Shun WANG,CHN,111.74,Léon MARCHAND,FRA,106.98,4.26,2.46,2.945,7,False,False,True,False
+Men 100m Freestyle,Men,100,Sprint (50-100m),Freestyle,Simonas BILIS,LTU,46.58,Egor KORNEV,RUS,44.66,4.122,3.826,3.394,9,False,False,True,True
+Women 800m Freestyle,Women,800,Distance (400-1500m),Freestyle,Leah SMITH,USA,490.17,Lani PALLISTER,AUS,471.7,3.768,2.287,4.406,6,False,False,True,False
+Women 200m Breaststroke,Women,200,Middle (200m),Breaststroke,Molly RENSHAW,GBR,138.51,Kate DOUGLASS,USA,133.32,3.747,1.415,2.107,6,False,False,True,False
+Women 50m Butterfly,Women,50,Sprint (50-100m),Butterfly,Jeanette OTTESEN,DEN,24.92,Gretchen WALSH,USA,24.01,3.652,2.388,2.728,7,False,False,True,False
+Men 50m Backstroke,Men,50,Sprint (50-100m),Backstroke,Junya KOGA,JPN,22.85,Pieter COETZE,RSA,22.02,3.632,3.306,2.974,9,False,False,True,True
+Men 100m IM,Men,100,Sprint (50-100m),IM,Michael ANDREW,USA,51.84,Egor KORNEV,RUS,49.96,3.627,2.305,2.889,9,False,False,True,True
+Women 400m Freestyle,Women,400,Distance (400-1500m),Freestyle,Leah SMITH,USA,237.78,Lani PALLISTER,AUS,229.35,3.545,1.963,2.675,7,False,False,True,False
+Men 100m Backstroke,Men,100,Sprint (50-100m),Backstroke,Mitchell LARKIN,AUS,49.65,Pieter COETZE,RSA,47.89,3.545,2.728,1.904,7,False,False,True,False
+Women 100m Butterfly,Women,100,Sprint (50-100m),Butterfly,Katinka HOSSZU,HUN,55.12,Gretchen WALSH,USA,53.2,3.483,2.172,2.502,5,False,False,True,False
+Women 100m Backstroke,Women,100,Sprint (50-100m),Backstroke,Katinka HOSSZU,HUN,55.54,Claire CURZAN,USA,53.63,3.439,1.228,1.03,4,False,False,True,False
+Women 200m Backstroke,Women,200,Middle (200m),Backstroke,Katinka HOSSZU,HUN,120.79,Claire CURZAN,USA,116.85,3.262,2.648,3.128,5,False,False,True,False
+Men 100m Breaststroke,Men,100,Sprint (50-100m),Breaststroke,Marco KOCH,GER,56.77,Van MATHIAS,USA,55.0,3.118,1.849,1.885,9,False,False,True,True
+Men 50m Butterfly,Men,50,Sprint (50-100m),Butterfly,Chad LE CLOS,RSA,21.98,Egor KORNEV,RUS,21.31,3.048,3.857,4.203,9,False,False,True,True
+Men 200m Backstroke,Men,200,Middle (200m),Backstroke,Radoslaw KAWECKI,POL,107.63,Hubert KOS,HUN,104.4,3.001,0.7,1.821,3,False,True,False,False
+Women 50m Backstroke,Women,50,Sprint (50-100m),Backstroke,Etiene MEDEIROS,BRA,25.82,Sara CURTIS,ITA,25.05,2.982,1.587,1.323,5,False,False,True,False
+Men 400m IM,Men,400,Distance (400-1500m),IM,Daiya SETO,JPN,239.24,Léon MARCHAND,FRA,232.23,2.93,2.055,1.004,6,False,False,True,False
+Women 100m IM,Women,100,Sprint (50-100m),IM,Katinka HOSSZU,HUN,57.24,Gretchen WALSH,USA,55.89,2.358,1.749,2.401,4,False,False,True,False
+Men 200m Butterfly,Men,200,Middle (200m),Butterfly,Chad LE CLOS,RSA,108.76,Léon MARCHAND,FRA,106.3,2.262,2.397,2.605,4,False,False,True,False
+Men 50m Breaststroke,Men,50,Sprint (50-100m),Breaststroke,Cameron VAN DER BURGH,RSA,25.64,Emre SAKCI,TUR,25.14,1.95,1.61,1.108,4,False,False,True,False
+Women 200m IM,Women,200,Middle (200m),IM,Katinka HOSSZU,HUN,122.9,Kate DOUGLASS,USA,120.55,1.912,3.017,2.939,3,False,True,False,False
+Men 200m Freestyle,Men,200,Middle (200m),Freestyle,Taehwan PARK,KOR,101.03,Luke HOBSON,USA,99.39,1.623,1.337,1.495,4,False,False,True,False
+Women 200m Butterfly,Women,200,Middle (200m),Butterfly,Katinka HOSSZU,HUN,122.15,Regan SMITH,USA,120.26,1.547,2.692,2.782,5,False,False,True,False
+Men 400m Freestyle,Men,400,Distance (400-1500m),Freestyle,Taehwan PARK,KOR,214.59,Zhanshuo ZHANG,CHN,211.81,1.295,1.452,2.616,4,False,False,True,False
+Women 200m Freestyle,Women,200,Middle (200m),Freestyle,Federica PELLEGRINI,ITA,111.73,Lani PALLISTER,AUS,110.35,1.235,1.426,1.515,4,False,False,True,False
+Women 50m Breaststroke,Women,50,Sprint (50-100m),Breaststroke,Lilly KING,USA,28.92,Qianting TANG,CHN,28.59,1.141,2.639,3.186,2,False,True,False,False
+Men 1500m Freestyle,Men,1500,Distance (400-1500m),Freestyle,Taehwan PARK,KOR,855.51,Samuel SHORT,AUS,849.38,0.717,1.344,1.165,4,False,False,True,False
+Women 100m Breaststroke,Women,100,Sprint (50-100m),Breaststroke,Alia ATKINSON,JAM,63.03,Qianting TANG,CHN,62.62,0.65,1.63,1.649,2,False,True,False,False
+Men 100m Butterfly,Men,100,Sprint (50-100m),Butterfly,Chad LE CLOS,RSA,48.08,Maxime GROUSSET,FRA,47.8,0.582,3.583,3.9,5,False,False,True,False
+Men 200m Breaststroke,Men,200,Middle (200m),Breaststroke,Marco KOCH,GER,121.21,Noah CAKIR,USA,120.99,0.182,1.437,1.994,3,False,True,False,False
+Women 400m IM,Women,400,Distance (400-1500m),IM,Katinka HOSSZU,HUN,261.67,Jenna FORRESTER,AUS,262.36,-0.264,1.2,3.251,1,True,True,False,False

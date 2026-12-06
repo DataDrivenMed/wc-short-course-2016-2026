@@ -1,0 +1,205 @@
+year,city,event_name,gender_label,distance,distance_tier,stroke_label,bronze_athlete,bronze_nation,bronze_time,bronze_rt,fourth_athlete,fourth_nation,fourth_time,fourth_rt,margin_sec,margin_pct,rt_diff_sec,block_decided
+2016,Windsor,Men 100m Breaststroke,Men,100,Sprint (50-100m),Breaststroke,Fabio SCOZZOLI,ITA,57.04,0.62,Felipe FRANCA SILVA,BRA,57.05,0.66,0.01,0.0176,0.04,True
+2016,Windsor,Women 50m Backstroke,Women,50,Sprint (50-100m),Backstroke,Alexandra Margaret DE LOOF,USA,26.14,0.58,Mariia KAMENEVA,RUS,26.15,0.59,0.01,0.0387,0.01,True
+2016,Windsor,Women 50m Butterfly,Women,50,Sprint (50-100m),Butterfly,Rikako IKEE,JPN,25.32,0.64,Melanie HENIQUE,FRA,25.33,0.62,0.01,0.0401,-0.02,False
+2016,Windsor,Women 100m Backstroke,Women,100,Sprint (50-100m),Backstroke,Georgia DAVIES,GBR,56.45,0.61,Emily SEEBOHM,AUS,56.46,0.68,0.01,0.018,0.07,True
+2018,Hangzhou,Men 50m Backstroke,Men,50,Sprint (50-100m),Backstroke,Shane RYAN,IRL,22.76,0.62,Kliment KOLESNIKOV,RUS,22.77,0.71,0.01,0.0443,0.09,True
+2022,Melbourne,Women 100m Breaststroke,Women,100,Sprint (50-100m),Breaststroke,Anna ELENDT,GER,64.05,0.69,Qianting TANG,CHN,64.06,0.7,0.01,0.016,0.01,True
+2026,Beijing,Women 50m Butterfly,Women,50,Sprint (50-100m),Butterfly,Alexandria PERKINS,AUS,24.72,0.67,Claire CURZAN,USA,24.73,0.64,0.01,0.0416,-0.03,False
+2026,Beijing,Men 100m Breaststroke,Men,100,Sprint (50-100m),Breaststroke,Ilya SHYMANOVICH,BLR,55.99,0.64,Kirill PRIGODA,RUS,56.0,0.59,0.01,0.0182,-0.05,False
+2018,Hangzhou,Women 50m Backstroke,Women,50,Sprint (50-100m),Backstroke,Holly BARRATT,AUS,26.04,0.55,Yuanhui FU,CHN,26.06,0.59,0.02,0.0773,0.04,True
+2026,Beijing,Men 100m Freestyle,Men,100,Sprint (50-100m),Freestyle,Flynn SOUTHAM,AUS,45.08,0.61,Chris GUILIANO,USA,45.1,0.64,0.02,0.0448,0.03,True
+2018,Hangzhou,Men 50m Butterfly,Men,50,Sprint (50-100m),Butterfly,Dylan CARTER,TTO,22.38,0.59,Marius KUSCH,GER,22.4,0.66,0.02,0.0917,0.07,True
+2016,Windsor,Men 200m IM,Men,200,Middle (200m),IM,Daiya SETO,JPN,112.89,0.61,Josh PRENOT,USA,112.91,0.72,0.02,0.0179,0.11,True
+2024,Budapest,Men 100m IM,Men,100,Sprint (50-100m),IM,Caio PUMPUTIS,BRA,51.35,0.62,Michael ANDREW,USA,51.37,0.67,0.02,0.0397,0.05,True
+2018,Hangzhou,Men 100m Freestyle,Men,100,Sprint (50-100m),Freestyle,Chad LE CLOS,RSA,45.89,0.62,Vladislav GRINEV,RUS,45.92,0.65,0.03,0.0658,0.03,True
+2018,Hangzhou,Men 50m Breaststroke,Men,50,Sprint (50-100m),Breaststroke,Felipe LIMA,BRA,25.8,0.63,Kirill PRIGODA,RUS,25.83,0.63,0.03,0.1181,0.0,False
+2018,Hangzhou,Men 200m Freestyle,Men,200,Middle (200m),Freestyle,Alexander GRAHAM,AUS,102.28,0.79,Xinjie JI,CHN,102.31,0.73,0.03,0.0296,-0.06,False
+2022,Melbourne,Women 50m Freestyle,Women,50,Sprint (50-100m),Freestyle,Anna HOPKIN,GBR,23.68,0.67,Julie Kepp JENSEN,DEN,23.71,0.63,0.03,0.1302,-0.04,False
+2024,Budapest,Men 100m Freestyle,Men,100,Sprint (50-100m),Freestyle,Jordan CROOKS,CAY,45.48,0.67,Chris GUILIANO,USA,45.51,0.64,0.03,0.0661,-0.03,False
+2026,Beijing,Men 100m Butterfly,Men,100,Sprint (50-100m),Butterfly,Noè PONTI,SUI,47.91,0.65,Ilya KHARUN,USA,47.94,0.64,0.03,0.0628,-0.01,False
+2026,Beijing,Men 50m Freestyle,Men,50,Sprint (50-100m),Freestyle,Jack ALEXY,USA,20.45,0.65,Josh LIENDO,CAN,20.48,0.62,0.03,0.1491,-0.03,False
+2022,Melbourne,Men 50m Butterfly,Men,50,Sprint (50-100m),Butterfly,Szebasztian SZABO,HUN,21.98,0.58,Tzen Wei TEONG,SGP,22.01,0.58,0.03,0.1377,0.0,False
+2021,Abu Dhabi,Men 50m Breaststroke,Men,50,Sprint (50-100m),Breaststroke,Joao GOMES JUNIOR,BRA,25.8,0.64,Ilya SHYMANOVICH,BLR,25.84,0.63,0.04,0.1567,-0.01,False
+2024,Budapest,Men 100m Backstroke,Men,100,Sprint (50-100m),Backstroke,Kacper STOKOWSKI,POL,49.16,0.58,Pavel SAMUSENKO,AQU,49.2,0.82,0.04,0.082,0.24,True
+2026,Beijing,Women 50m Breaststroke,Women,50,Sprint (50-100m),Breaststroke,Ruta MEILUTYTE,LTU,29.02,0.58,Benedetta PILATO,ITA,29.06,0.65,0.04,0.1399,0.07,True
+2021,Abu Dhabi,Women 50m Breaststroke,Women,50,Sprint (50-100m),Breaststroke,Sophie HANSSON,SWE,29.55,0.71,Mona MC SHARRY,IRL,29.59,0.63,0.04,0.1363,-0.08,False
+2016,Windsor,Men 100m IM,Men,100,Sprint (50-100m),IM,Shinri SHIOURA,JPN,52.17,0.68,Shun WANG,CHN,52.21,0.64,0.04,0.0772,-0.04,False
+2018,Hangzhou,Women 50m Butterfly,Women,50,Sprint (50-100m),Butterfly,Kelsi DAHLIA,USA,24.97,0.61,Melanie HENIQUE,FRA,25.02,0.61,0.05,0.2043,0.0,False
+2018,Hangzhou,Men 50m Freestyle,Men,50,Sprint (50-100m),Freestyle,Bradley TANDY,RSA,20.94,0.6,Simonas BILIS,LTU,20.99,0.68,0.05,0.2459,0.08,True
+2018,Hangzhou,Men 100m IM,Men,100,Sprint (50-100m),IM,Michael ANDREW,USA,51.58,0.7,Sergei FESIKOV,RUS,51.63,0.7,0.05,0.0988,0.0,False
+2018,Hangzhou,Men 200m IM,Men,200,Middle (200m),IM,Hiromasa FUJIMORI,JPN,112.73,0.68,Mitchell LARKIN,AUS,112.78,0.69,0.05,0.045,0.01,False
+2016,Windsor,Men 50m Freestyle,Men,50,Sprint (50-100m),Freestyle,Simonas BILIS,LTU,21.23,0.71,Clement MIGNON,FRA,21.28,0.62,0.05,0.237,-0.09,False
+2021,Abu Dhabi,Men 100m Backstroke,Men,100,Sprint (50-100m),Backstroke,Robert GLINTA,ROU,49.6,0.63,Pavel SAMUSENKO,RSF,49.65,0.55,0.05,0.1016,-0.08,False
+2016,Windsor,Men 50m Breaststroke,Men,50,Sprint (50-100m),Breaststroke,Felipe LIMA,BRA,25.98,0.67,Kirill PRIGODA,RUS,26.03,0.62,0.05,0.195,-0.05,False
+2026,Beijing,Men 50m Backstroke,Men,50,Sprint (50-100m),Backstroke,Jiayu XU,CHN,22.27,0.53,Kliment KOLESNIKOV,RUS,22.33,0.64,0.06,0.2725,0.11,True
+2021,Abu Dhabi,Men 100m IM,Men,100,Sprint (50-100m),IM,Thomas CECCON,ITA,51.4,0.69,Daiya SETO,JPN,51.46,0.59,0.06,0.1174,-0.1,False
+2018,Hangzhou,Men 100m Backstroke,Men,100,Sprint (50-100m),Backstroke,Kliment KOLESNIKOV,RUS,49.4,0.68,Mitchell LARKIN,AUS,49.46,0.63,0.06,0.1219,-0.05,False
+2016,Windsor,Women 50m Freestyle,Women,50,Sprint (50-100m),Freestyle,Madison KENNEDY,USA,23.93,0.65,Jeanette OTTESEN,DEN,24.0,0.66,0.07,0.2966,0.01,False
+2021,Abu Dhabi,Women 100m Freestyle,Women,100,Sprint (50-100m),Freestyle,Abbey WEITZEIL,USA,51.64,0.63,Katarzyna WASICK,POL,51.71,0.7,0.07,0.1373,0.07,True
+2021,Abu Dhabi,Men 200m Breaststroke,Men,200,Middle (200m),Breaststroke,Will LICON,USA,122.84,0.67,Erik PERSSON,SWE,122.91,0.68,0.07,0.0572,0.01,False
+2016,Windsor,Men 200m Backstroke,Men,200,Middle (200m),Backstroke,Masaki KANEKO,JPN,109.18,0.55,Mitchell LARKIN,AUS,109.25,0.61,0.07,0.065,0.06,False
+2022,Melbourne,Men 100m Freestyle,Men,100,Sprint (50-100m),Freestyle,Alessandro MIRESSI,ITA,45.57,0.68,David POPOVICI,ROU,45.64,0.64,0.07,0.155,-0.04,False
+2022,Melbourne,Men 50m Backstroke,Men,50,Sprint (50-100m),Backstroke,Kacper STOKOWSKI,POL,22.74,0.57,Lorenzo MORA,ITA,22.81,0.53,0.07,0.3092,-0.04,False
+2022,Melbourne,Men 100m Breaststroke,Men,100,Sprint (50-100m),Breaststroke,Adam PEATY,GBR,56.25,0.61,Haiyang QIN,CHN,56.33,0.63,0.08,0.1432,0.02,False
+2022,Melbourne,Men 100m Backstroke,Men,100,Sprint (50-100m),Backstroke,Isaac Alan COOPER,AUS,49.52,0.59,Pieter COETZE,RSA,49.6,0.62,0.08,0.1649,0.03,False
+2018,Hangzhou,Women 100m Butterfly,Women,100,Sprint (50-100m),Butterfly,Daiene DIAS,BRA,56.31,0.62,Ilaria BIANCHI,ITA,56.39,0.68,0.08,0.1454,0.06,False
+2021,Abu Dhabi,Women 50m Freestyle,Women,50,Sprint (50-100m),Freestyle,Katarzyna WASICK,POL,23.4,0.64,Mariia KAMENEVA,RSF,23.48,0.64,0.08,0.3466,0.0,False
+2016,Windsor,Women 400m IM,Women,400,Distance (400-1500m),IM,Madisyn COX,USA,267.78,0.8,Hannah MILEY,GBR,267.86,0.62,0.08,0.0306,-0.18,False
+2016,Windsor,Men 50m Butterfly,Men,50,Sprint (50-100m),Butterfly,David MORGAN,AUS,22.47,0.6,Andrii GOVOROV,UKR,22.55,0.51,0.08,0.364,-0.09,False
+2024,Budapest,Men 50m Backstroke,Men,50,Sprint (50-100m),Backstroke,Shane RYAN,IRL,22.56,0.56,Hubert KOS,HUN,22.64,0.55,0.08,0.356,-0.01,False
+2018,Hangzhou,Women 50m Breaststroke,Women,50,Sprint (50-100m),Breaststroke,Martina CARRARO,ITA,29.59,0.6,Jenna LAUKKANEN,FIN,29.68,0.65,0.09,0.3098,0.05,False
+2018,Hangzhou,Women 50m Freestyle,Women,50,Sprint (50-100m),Freestyle,Etiene MEDEIROS,BRA,23.76,0.63,Mallory COMERFORD,USA,23.86,0.66,0.1,0.4312,0.03,False
+2024,Budapest,Women 50m Backstroke,Women,50,Sprint (50-100m),Backstroke,Kylie MASSE,CAN,25.78,0.56,Ingrid WILM,CAN,25.88,0.63,0.1,0.3964,0.07,False
+2021,Abu Dhabi,Women 50m Backstroke,Women,50,Sprint (50-100m),Backstroke,Louise HANSSON,SWE,25.86,0.67,Analia PIGREE,FRA,25.96,0.57,0.1,0.3957,-0.1,False
+2024,Budapest,Men 200m Breaststroke,Men,200,Middle (200m),Breaststroke,Yamato FUKASAWA,JPN,122.01,0.63,Aleksandr ZHIGALOV,AQU,122.12,0.68,0.11,0.0905,0.05,False
+2024,Budapest,Men 200m Freestyle,Men,200,Middle (200m),Freestyle,Lucas Pierre A. HENVEAUX,BEL,101.13,0.65,Danas RAPSYS,LTU,101.24,0.64,0.11,0.1116,-0.01,False
+2022,Melbourne,Women 50m Breaststroke,Women,50,Sprint (50-100m),Breaststroke,Lilly KING,USA,29.11,0.62,Qianting TANG,CHN,29.22,0.68,0.11,0.386,0.06,False
+2021,Abu Dhabi,Women 100m Breaststroke,Women,100,Sprint (50-100m),Breaststroke,Mona MC SHARRY,IRL,63.92,0.64,Alia ATKINSON,JAM,64.03,0.66,0.11,0.1733,0.02,False
+2016,Windsor,Women 100m Freestyle,Women,100,Sprint (50-100m),Freestyle,Penny OLEKSIAK,CAN,52.01,0.72,Rikako IKEE,JPN,52.12,0.64,0.11,0.2123,-0.08,False
+2018,Hangzhou,Women 100m Breaststroke,Women,100,Sprint (50-100m),Breaststroke,Jessica HANSEN,AUS,64.61,0.67,Martina CARRARO,ITA,64.73,0.61,0.12,0.1889,-0.06,False
+2022,Melbourne,Men 50m Freestyle,Men,50,Sprint (50-100m),Freestyle,Dylan CARTER,TTO,20.72,0.61,Szebasztian SZABO,HUN,20.84,0.59,0.12,0.5865,-0.02,False
+2021,Abu Dhabi,Women 100m IM,Women,100,Sprint (50-100m),IM,Mariia KAMENEVA,RSF,58.15,0.63,Maria UGOLKOVA,SUI,58.27,0.61,0.12,0.2076,-0.02,False
+2021,Abu Dhabi,Men 50m Butterfly,Men,50,Sprint (50-100m),Butterfly,Matteo RIVOLTA,ITA,22.02,0.64,Szebasztian SZABO,HUN,22.14,0.57,0.12,0.5472,-0.07,False
+2026,Beijing,Men 100m Backstroke,Men,100,Sprint (50-100m),Backstroke,Jiayu XU,CHN,48.66,0.52,Pavel SAMUSENKO,RUS,48.78,0.63,0.12,0.2506,0.11,False
+2021,Abu Dhabi,Women 100m Backstroke,Women,100,Sprint (50-100m),Backstroke,Katharine BERKOFF,USA,55.4,0.56,Kira TOUSSAINT,NED,55.53,0.52,0.13,0.2355,-0.04,False
+2024,Budapest,Women 100m Butterfly,Women,100,Sprint (50-100m),Butterfly,Alexandria PERKINS,AUS,55.1,0.65,Louise HANSSON,SWE,55.23,0.73,0.13,0.2466,0.08,False
+2024,Budapest,Women 200m Freestyle,Women,200,Middle (200m),Freestyle,Claire WEINSTEIN,USA,111.62,0.75,Lani PALLISTER,AUS,111.75,0.72,0.13,0.1175,-0.03,False
+2022,Melbourne,Men 100m Butterfly,Men,100,Sprint (50-100m),Butterfly,Marius KUSCH,GER,49.12,0.65,Noè PONTI,SUI,49.25,0.69,0.13,0.2675,0.04,False
+2022,Melbourne,Men 50m Breaststroke,Men,50,Sprint (50-100m),Breaststroke,Simone CERASUOLO,ITA,25.68,0.65,Haiyang QIN,CHN,25.82,0.65,0.14,0.5516,0.0,False
+2022,Melbourne,Women 50m Butterfly,Women,50,Sprint (50-100m),Butterfly,Yufei ZHANG,CHN,24.71,0.61,Beryl GASTALDELLO,FRA,24.85,0.66,0.14,0.5682,0.05,False
+2016,Windsor,Women 50m Breaststroke,Women,50,Sprint (50-100m),Breaststroke,Molly HANNIS,USA,29.58,0.64,Jenna LAUKKANEN,FIN,29.72,0.63,0.14,0.4841,-0.01,False
+2026,Beijing,Women 50m Backstroke,Women,50,Sprint (50-100m),Backstroke,Marrit STEENBERGEN,NED,25.37,0.66,Katharine BERKOFF,USA,25.52,0.58,0.15,0.5988,-0.08,False
+2022,Melbourne,Women 400m IM,Women,400,Distance (400-1500m),IM,Waka KOBORI,JPN,269.03,0.72,Leah SMITH,USA,269.18,0.71,0.15,0.0563,-0.01,False
+2024,Budapest,Women 50m Butterfly,Women,50,Sprint (50-100m),Butterfly,Alexandria PERKINS,AUS,24.68,0.66,Arina SURKOVA,AQU,24.84,0.7,0.16,0.6664,0.04,False
+2024,Budapest,Women 100m Breaststroke,Women,100,Sprint (50-100m),Breaststroke,Eneli JEFIMOVA,EST,63.25,0.68,Alina ZMUSHKA,AQU,63.41,0.69,0.16,0.2565,0.01,False
+2016,Windsor,Men 100m Butterfly,Men,100,Sprint (50-100m),Butterfly,David MORGAN,AUS,49.31,0.61,Adam BARRETT,GBR,49.47,0.66,0.16,0.3328,0.05,False
+2026,Beijing,Men 400m IM,Men,400,Distance (400-1500m),IM,Alberto RAZZETTI,ITA,237.62,0.62,Tomoyuki MATSUSHITA,JPN,237.78,0.59,0.16,0.0689,-0.03,False
+2021,Abu Dhabi,Men 200m Butterfly,Men,200,Middle (200m),Butterfly,Chad LE CLOS,RSA,109.84,0.64,Trenton JULIAN,USA,110.01,0.65,0.17,0.1559,0.01,False
+2024,Budapest,Men 50m Freestyle,Men,50,Sprint (50-100m),Freestyle,Jack ALEXY,USA,20.61,0.68,Chris GUILIANO,USA,20.78,0.64,0.17,0.842,-0.04,False
+2026,Beijing,Women 100m Breaststroke,Women,100,Sprint (50-100m),Breaststroke,Florine GASPARD,BEL,63.41,0.69,Eneli JEFIMOVA,EST,63.58,0.67,0.17,0.2715,-0.02,False
+2021,Abu Dhabi,Women 200m Breaststroke,Women,200,Middle (200m),Breaststroke,Molly RENSHAW,GBR,137.96,0.69,Sophie HANSSON,SWE,138.13,0.74,0.17,0.1233,0.05,False
+2021,Abu Dhabi,Men 50m Freestyle,Men,50,Sprint (50-100m),Freestyle,Joshua LIENDO EDWARDS,CAN,20.76,0.66,Lorenzo ZAZZERI,ITA,20.94,0.64,0.18,0.8802,-0.02,False
+2016,Windsor,Men 100m Freestyle,Men,100,Sprint (50-100m),Freestyle,Tommaso D'ORSOGNA,AUS,46.7,0.68,Blake PIERONI,USA,46.88,0.6,0.18,0.3864,-0.08,False
+2016,Windsor,Men 100m Backstroke,Men,100,Sprint (50-100m),Backstroke,Jiayu XU,CHN,50.02,0.56,Junya KOGA,JPN,50.21,0.52,0.19,0.3827,-0.04,False
+2021,Abu Dhabi,Men 100m Breaststroke,Men,100,Sprint (50-100m),Breaststroke,Nic FINK,USA,55.87,0.69,Arno KAMMINGA,NED,56.06,0.66,0.19,0.3411,-0.03,False
+2026,Beijing,Men 50m Butterfly,Men,50,Sprint (50-100m),Butterfly,Noè PONTI,SUI,21.45,0.64,Caeleb DRESSEL,USA,21.64,0.62,0.19,0.8916,-0.02,False
+2024,Budapest,Women 200m Backstroke,Women,200,Middle (200m),Backstroke,Anastasiya SHKURDAI,AQU,120.56,0.63,Phoebe BACON,USA,120.76,0.62,0.2,0.1694,-0.01,False
+2026,Beijing,Women 100m Freestyle,Women,100,Sprint (50-100m),Freestyle,Gretchen WALSH,USA,50.92,0.71,Beryl GASTALDELLO,FRA,51.12,0.64,0.2,0.4043,-0.07,False
+2022,Melbourne,Women 50m Backstroke,Women,50,Sprint (50-100m),Backstroke,Mollie O'CALLAGHAN,AUS,25.61,0.57,Kylie MASSE,CAN,25.81,0.58,0.2,0.7921,0.01,False
+2024,Budapest,Women 50m Breaststroke,Women,50,Sprint (50-100m),Breaststroke,Lilly KING,USA,28.91,0.64,Benedetta PILATO,ITA,29.11,0.65,0.2,0.7008,0.01,False
+2018,Hangzhou,Men 100m Butterfly,Men,100,Sprint (50-100m),Butterfly,Zhuhao LI,CHN,49.25,0.64,Mehdy METELLA,FRA,49.45,0.67,0.2,0.4124,0.03,False
+2018,Hangzhou,Men 400m Freestyle,Men,400,Distance (400-1500m),Freestyle,Gabriele DETTI,ITA,217.54,0.75,Martin MALYUTIN,RUS,217.75,0.71,0.21,0.0981,-0.04,False
+2018,Hangzhou,Women 100m IM,Women,100,Sprint (50-100m),IM,Alia ATKINSON,JAM,58.11,0.65,Melanie MARGALIS,USA,58.32,0.69,0.21,0.3667,0.04,False
+2016,Windsor,Men 50m Backstroke,Men,50,Sprint (50-100m),Backstroke,Pavel SANKOVICH,BLR,23.03,0.55,Albert SUBIRATS,VEN,23.26,0.59,0.23,1.0066,0.04,False
+2021,Abu Dhabi,Men 100m Freestyle,Men,100,Sprint (50-100m),Freestyle,Joshua LIENDO EDWARDS,CAN,45.82,0.63,Vladislav GRINEV,RSF,46.05,0.64,0.23,0.5047,0.01,False
+2024,Budapest,Women 400m Freestyle,Women,400,Distance (400-1500m),Freestyle,Mary-Sophie HARVEY,CAN,234.88,0.71,Paige MADDEN,USA,235.12,0.73,0.24,0.1042,0.02,False
+2016,Windsor,Men 400m Freestyle,Men,400,Distance (400-1500m),Freestyle,Peter BERNEK,HUN,217.65,0.74,Wojciech WOJDAK,POL,217.9,0.74,0.25,0.1165,0.0,False
+2018,Hangzhou,Women 200m IM,Women,200,Middle (200m),IM,Kathleen BAKER,USA,125.54,0.72,Shiwen YE,CHN,125.79,0.69,0.25,0.2028,-0.03,False
+2022,Melbourne,Men 100m IM,Men,100,Sprint (50-100m),IM,Finlay KNOX,CAN,51.1,0.66,Shaine CASAS,USA,51.36,0.59,0.26,0.5101,-0.07,False
+2022,Melbourne,Men 200m IM,Men,200,Middle (200m),IM,Finlay KNOX,CAN,111.04,0.66,Shaine CASAS,USA,111.31,0.62,0.27,0.2451,-0.04,False
+2021,Abu Dhabi,Women 800m Freestyle,Women,800,Distance (400-1500m),Freestyle,Simona QUADARELLA,ITA,487.99,0.77,Isabel GOSE,GER,488.26,0.81,0.27,0.0559,0.04,False
+2026,Beijing,Men 50m Breaststroke,Men,50,Sprint (50-100m),Breaststroke,Simone CERASUOLO,ITA,25.38,0.6,Michael HOULIE,RSA,25.65,0.61,0.27,1.074,0.01,False
+2026,Beijing,Men 200m IM,Men,200,Middle (200m),IM,Alberto RAZZETTI,ITA,110.08,0.59,Tomoyuki MATSUSHITA,JPN,110.35,0.58,0.27,0.2524,-0.01,False
+2022,Melbourne,Women 200m Freestyle,Women,200,Middle (200m),Freestyle,Marrit STEENBERGEN,NED,112.28,0.73,Erin GEMMELL,USA,112.56,0.8,0.28,0.2508,0.07,False
+2018,Hangzhou,Men 200m Butterfly,Men,200,Middle (200m),Butterfly,Zhuhao LI,CHN,110.39,0.64,Aleksandr KHARLANOV,RUS,110.67,0.7,0.28,0.2587,0.06,False
+2024,Budapest,Women 50m Freestyle,Women,50,Sprint (50-100m),Freestyle,Katarzyna WASICK,POL,23.37,0.64,Eva OKARO,GBR,23.66,0.67,0.29,1.2703,0.03,False
+2021,Abu Dhabi,Men 100m Butterfly,Men,100,Sprint (50-100m),Butterfly,Andrei MINAKOV,RSF,49.21,0.64,Youssef RAMADAN,EGY,49.5,0.64,0.29,0.5934,0.0,False
+2021,Abu Dhabi,Men 200m Backstroke,Men,200,Middle (200m),Backstroke,Christian DIENER,GER,108.97,0.61,Lorenzo MORA,ITA,109.27,0.61,0.3,0.276,0.0,False
+2026,Beijing,Women 200m Backstroke,Women,200,Middle (200m),Backstroke,Ingrid WILM,CAN,120.34,0.65,Pauline MAHIEU,FRA,120.65,0.63,0.31,0.2653,-0.02,False
+2024,Budapest,Men 100m Breaststroke,Men,100,Sprint (50-100m),Breaststroke,Ilya SHYMANOVICH,AQU,55.6,0.67,Denis PETRASHOV,KGZ,55.91,0.7,0.31,0.5589,0.03,False
+2022,Melbourne,Men 200m Breaststroke,Men,200,Middle (200m),Breaststroke,Haiyang QIN,CHN,122.22,0.66,Ippei WATANABE,JPN,122.53,0.66,0.31,0.2576,0.0,False
+2024,Budapest,Men 50m Butterfly,Men,50,Sprint (50-100m),Butterfly,Nyls KORSTANJE,NED,21.68,0.59,Szebasztian SZABO,HUN,22.0,0.59,0.32,1.5009,0.0,False
+2024,Budapest,Women 200m Butterfly,Women,200,Middle (200m),Butterfly,Elizabeth DEKKERS,AUS,122.91,0.71,Alex SHACKELL,USA,123.23,0.68,0.32,0.2682,-0.03,False
+2021,Abu Dhabi,Women 50m Butterfly,Women,50,Sprint (50-100m),Butterfly,Claire CURZAN,USA,24.55,0.63,Torri HUSKE,USA,24.88,0.65,0.33,1.3502,0.02,False
+2026,Beijing,Men 100m IM,Men,100,Sprint (50-100m),IM,Javier ACEVEDO,CAN,50.74,0.66,Grant HOUSE,USA,51.07,0.64,0.33,0.6605,-0.02,False
+2026,Beijing,Women 100m Butterfly,Women,100,Sprint (50-100m),Butterfly,Yufei ZHANG,CHN,54.72,0.64,Alex SHACKELL,USA,55.05,0.64,0.33,0.6203,0.0,False
+2024,Budapest,Women 100m Backstroke,Women,100,Sprint (50-100m),Backstroke,Ingrid WILM,CAN,55.75,0.62,Iona ANDERSON,AUS,56.08,0.6,0.33,0.6049,-0.02,False
+2024,Budapest,Men 200m Backstroke,Men,200,Middle (200m),Backstroke,Mewen TOMAC,FRA,109.93,0.56,Daiki YANAGAWA,JPN,110.28,0.62,0.35,0.3313,0.06,False
+2018,Hangzhou,Men 100m Breaststroke,Men,100,Sprint (50-100m),Breaststroke,Yasuhiro KOSEKI,JPN,56.13,0.68,Fabio SCOZZOLI,ITA,56.48,0.62,0.35,0.6249,-0.06,False
+2018,Hangzhou,Women 200m Breaststroke,Women,200,Middle (200m),Breaststroke,Fanny LECLUYSE,BEL,138.85,0.7,Jingyao YU,CHN,139.2,0.72,0.35,0.253,0.02,False
+2021,Abu Dhabi,Women 100m Butterfly,Women,100,Sprint (50-100m),Butterfly,Claire CURZAN,USA,55.39,0.62,Torri HUSKE,USA,55.75,0.63,0.36,0.6541,0.01,False
+2024,Budapest,Men 100m Butterfly,Men,100,Sprint (50-100m),Butterfly,Matthew TEMPLE,AUS,48.71,0.64,Michele BUSA,ITA,49.08,0.64,0.37,0.7755,0.0,False
+2024,Budapest,Women 100m IM,Women,100,Sprint (50-100m),IM,Beryl GASTALDELLO,FRA,56.67,0.64,Mary-Sophie HARVEY,CAN,57.04,0.69,0.37,0.6714,0.05,False
+2016,Windsor,Men 400m IM,Men,400,Distance (400-1500m),IM,David VERRASZTO,HUN,241.56,0.79,Josh PRENOT,USA,241.94,0.7,0.38,0.1588,-0.09,False
+2026,Beijing,Women 50m Freestyle,Women,50,Sprint (50-100m),Freestyle,Sara CURTIS,ITA,23.02,0.7,Milou VAN WIJK,NED,23.41,0.7,0.39,1.728,0.0,False
+2021,Abu Dhabi,Men 200m IM,Men,200,Middle (200m),IM,Alberto RAZZETTI,ITA,111.54,0.62,Andreas VAZAIOS,GRE,111.94,0.66,0.4,0.3599,0.04,False
+2024,Budapest,Men 200m IM,Men,200,Middle (200m),IM,Finlay KNOX,CAN,110.9,0.69,Carson FOSTER,USA,111.32,0.64,0.42,0.3835,-0.05,False
+2021,Abu Dhabi,Women 400m Freestyle,Women,400,Distance (400-1500m),Freestyle,Siobhan Bernadette HAUGHEY,HKG,238.12,0.77,Anastasiia KIRPICHNIKOVA,RSF,238.56,0.76,0.44,0.1866,-0.01,False
+2022,Melbourne,Women 100m Freestyle,Women,100,Sprint (50-100m),Freestyle,Marrit STEENBERGEN,NED,51.25,0.73,Madison WILSON,AUS,51.7,0.69,0.45,0.8864,-0.04,False
+2024,Budapest,Women 200m Breaststroke,Women,200,Middle (200m),Breaststroke,Alex WALSH,USA,136.82999999999998,0.77,Alina ZMUSHKA,AQU,137.3,0.69,0.47,0.3547,-0.08,False
+2021,Abu Dhabi,Women 200m Freestyle,Women,200,Middle (200m),Freestyle,Paige MADDEN,USA,113.01,0.75,Katja FAIN,SLO,113.48,0.75,0.47,0.4261,0.0,False
+2022,Melbourne,Women 200m Butterfly,Women,200,Middle (200m),Butterfly,Elizabeth DEKKERS,AUS,123.94,0.7,Helena BACH,DEN,124.41,0.76,0.47,0.381,0.06,False
+2026,Beijing,Women 200m Butterfly,Women,200,Middle (200m),Butterfly,Zidi YU,CHN,121.38,0.64,Yiting YU,CHN,121.86,0.64,0.48,0.3991,0.0,False
+2016,Windsor,Women 400m Freestyle,Women,400,Distance (400-1500m),Freestyle,Chihiro IGARASHI,JPN,239.41,0.65,Katinka HOSSZU,HUN,239.89,0.68,0.48,0.2019,0.03,False
+2016,Windsor,Women 200m Breaststroke,Women,200,Middle (200m),Breaststroke,Chloe TUTTON,GBR,138.82999999999998,0.72,Lilly KING,USA,139.34,0.7,0.51,0.3682,-0.02,False
+2016,Windsor,Women 100m Butterfly,Women,100,Sprint (50-100m),Butterfly,Rikako IKEE,JPN,55.64,0.65,Katerine SAVARD,CAN,56.15,0.65,0.51,0.9253,0.0,False
+2022,Melbourne,Women 200m Backstroke,Women,200,Middle (200m),Backstroke,Kylie MASSE,CAN,121.26,0.6,Ingrid WILM,CAN,121.78,0.65,0.52,0.436,0.05,False
+2016,Windsor,Men 200m Freestyle,Men,200,Middle (200m),Freestyle,Aleksandr KRASNYKH,RUS,101.95,0.63,Dylan CARTER,TRI,102.48,0.6,0.53,0.5246,-0.03,False
+2021,Abu Dhabi,Men 200m Freestyle,Men,200,Middle (200m),Freestyle,Danas RAPSYS,LTU,101.73,0.62,Duncan SCOTT,GBR,102.27,0.65,0.54,0.5315,0.03,False
+2016,Windsor,Women 200m Butterfly,Women,200,Middle (200m),Butterfly,Yufei ZHANG,CHN,125.1,0.73,Ella EASTIN,USA,125.66,0.72,0.56,0.4585,-0.01,False
+2018,Hangzhou,Women 400m IM,Women,400,Distance (400-1500m),IM,Fantine LESAFFRE,FRA,267.31,0.79,Ilaria CUSINATO,ITA,267.88,0.75,0.57,0.2181,-0.04,False
+2022,Melbourne,Women 100m IM,Women,100,Sprint (50-100m),IM,Louise HANSSON,SWE,57.68,0.67,Sydney PICKREM,CAN,58.26,0.67,0.58,1.0082,0.0,False
+2022,Melbourne,Men 200m Freestyle,Men,200,Middle (200m),Freestyle,Tom DEAN,GBR,100.86,0.65,Drew KIBLER,USA,101.44,0.63,0.58,0.5816,-0.02,False
+2018,Hangzhou,Women 400m Freestyle,Women,400,Distance (400-1500m),Freestyle,Bingjie LI,CHN,237.99,0.72,Leah SMITH,USA,238.58,0.72,0.59,0.2522,0.0,False
+2026,Beijing,Women 100m IM,Women,100,Sprint (50-100m),IM,Anastasia GORBENKO,ISR,57.12,0.68,Abbie WOOD,GBR,57.72,0.68,0.6,1.0735,0.0,False
+2022,Melbourne,Men 400m Freestyle,Men,400,Distance (400-1500m),Freestyle,Danas RAPSYS,LTU,216.26,0.66,Katsuhiro MATSUMOTO,JPN,216.87,0.65,0.61,0.2845,-0.01,False
+2018,Hangzhou,Women 100m Freestyle,Women,100,Sprint (50-100m),Freestyle,Mallory COMERFORD,USA,51.63,0.68,Michelle COLEMAN,SWE,52.24,0.76,0.61,1.1928,0.08,False
+2018,Hangzhou,Women 200m Backstroke,Women,200,Middle (200m),Backstroke,Emily SEEBOHM,AUS,121.37,0.71,Katinka HOSSZU,HUN,121.99,0.65,0.62,0.5136,-0.06,False
+2026,Beijing,Men 200m Freestyle,Men,200,Middle (200m),Freestyle,Chris GUILIANO,USA,100.78,0.66,Carlos D'AMBROSIO,ITA,101.42,0.66,0.64,0.6439,0.0,False
+2022,Melbourne,Men 800m Freestyle,Men,800,Distance (400-1500m),Freestyle,Logan FONTAINE,FRA,453.12,0.77,Shogo TAKEDA,JPN,453.78,0.74,0.66,0.1467,-0.03,False
+2024,Budapest,Women 100m Freestyle,Women,100,Sprint (50-100m),Freestyle,Kate DOUGLASS,USA,50.73,0.66,Siobhan HAUGHEY,HKG,51.41,0.68,0.68,1.3516,0.02,False
+2022,Melbourne,Women 200m Breaststroke,Women,200,Middle (200m),Breaststroke,Tes SCHOUTEN,NED,138.19,0.67,Jenna STRAUCH,AUS,138.87,0.71,0.68,0.5008,0.04,False
+2026,Beijing,Women 200m IM,Women,200,Middle (200m),IM,Alex WALSH,USA,123.36,0.74,Roos VANOTTERDIJK,BEL,124.06,0.62,0.7,0.5807,-0.12,False
+2016,Windsor,Men 200m Breaststroke,Men,200,Middle (200m),Breaststroke,Mikhail DORINOV,RUS,123.09,0.7,Nic FINK,USA,123.79,0.71,0.7,0.5775,0.01,False
+2022,Melbourne,Men 200m Butterfly,Men,200,Middle (200m),Butterfly,Noè PONTI,SUI,109.42,0.67,Alberto RAZZETTI,ITA,110.12,0.7,0.7,0.6465,0.03,False
+2016,Windsor,Women 100m Breaststroke,Women,100,Sprint (50-100m),Breaststroke,Molly HANNIS,USA,63.89,0.67,Jenna LAUKKANEN,FIN,64.62,0.66,0.73,1.1582,-0.01,False
+2018,Hangzhou,Men 200m Breaststroke,Men,200,Middle (200m),Breaststroke,Marco KOCH,GER,121.42,0.71,Yasuhiro KOSEKI,JPN,122.18,0.66,0.76,0.6325,-0.05,False
+2021,Abu Dhabi,Women 200m Butterfly,Women,200,Middle (200m),Butterfly,Lana PUDAR,BIH,124.88,0.71,Svetlana CHIMROVA,RSF,125.65,0.72,0.77,0.626,0.01,False
+2016,Windsor,Women 100m IM,Women,100,Sprint (50-100m),IM,Alia ATKINSON,JAM,58.04,0.65,Marrit STEENBERGEN,NED,58.81,0.79,0.77,1.3452,0.14,False
+2022,Melbourne,Men 200m Backstroke,Men,200,Middle (200m),Backstroke,Lorenzo MORA,ITA,108.45,0.56,Yohann NDOYE-BROUARD,FRA,109.23,0.61,0.78,0.7262,0.05,False
+2026,Beijing,Men 200m Breaststroke,Men,200,Middle (200m),Breaststroke,Caspar CORBEAU,NED,121.23,0.69,Yamato OKADOME,JPN,122.02,0.63,0.79,0.6529,-0.06,False
+2021,Abu Dhabi,Women 200m Backstroke,Women,200,Middle (200m),Backstroke,Isabelle STADDEN,USA,122.2,0.58,Xuwei PENG,CHN,123.0,0.59,0.8,0.658,0.01,False
+2021,Abu Dhabi,Women 400m IM,Women,400,Distance (400-1500m),IM,Melanie MARGALIS,USA,266.63,0.72,Emma WEYANT,USA,267.45,0.75,0.82,0.3088,0.03,False
+2018,Hangzhou,Women 200m Freestyle,Women,200,Middle (200m),Freestyle,Femke HEEMSKERK,NED,112.36,0.74,Federica PELLEGRINI,ITA,113.18,0.69,0.82,0.7362,-0.05,False
+2018,Hangzhou,Women 200m Butterfly,Women,200,Middle (200m),Butterfly,Suzuka HASEGAWA,JPN,124.04,0.63,Lara GRANGEON,FRA,124.91,0.73,0.87,0.7155,0.1,False
+2026,Beijing,Women 200m Breaststroke,Women,200,Middle (200m),Breaststroke,Alexanne LEPAGE,CAN,136.11,0.75,Alex WALSH,USA,136.99,0.74,0.88,0.6601,-0.01,False
+2016,Windsor,Women 200m Freestyle,Women,200,Middle (200m),Freestyle,Taylor RUCK,CAN,112.5,0.75,Veronika POPOVA,RUS,113.39,0.78,0.89,0.7966,0.03,False
+2026,Beijing,Women 100m Backstroke,Women,100,Sprint (50-100m),Backstroke,Katharine BERKOFF,USA,54.9,0.58,Celia PULIDO ORTIZ,MEX,55.83,0.62,0.93,1.7341,0.04,False
+2018,Hangzhou,Men 400m IM,Men,400,Distance (400-1500m),IM,Brandonn ALMEIDA,BRA,243.71,0.65,Peter BERNEK,HUN,244.71,0.74,1.0,0.423,0.09,False
+2021,Abu Dhabi,Men 400m Freestyle,Men,400,Distance (400-1500m),Freestyle,Antonio DJAKOVIC,SUI,216.83,0.72,Marco DE TULLIO,ITA,217.83,0.66,1.0,0.4632,-0.06,False
+2026,Beijing,Men 200m Butterfly,Men,200,Middle (200m),Butterfly,Ilya KHARUN,USA,108.32,0.68,Alberto RAZZETTI,ITA,109.32,0.59,1.0,0.9407,-0.09,False
+2018,Hangzhou,Women 800m Freestyle,Women,800,Distance (400-1500m),Freestyle,Leah SMITH,USA,488.75,0.74,Bingjie LI,CHN,489.81,0.72,1.06,0.2189,-0.02,False
+2024,Budapest,Men 200m Butterfly,Men,200,Middle (200m),Butterfly,Krzysztof CHMIELEWSKI,POL,109.26,0.64,Andrei MINAKOV,AQU,110.39,0.69,1.13,1.044,0.05,False
+2026,Beijing,Men 200m Backstroke,Men,200,Middle (200m),Backstroke,Destin LASCO,USA,107.89,0.64,Yohann NDOYE-BROUARD,FRA,109.04,0.55,1.15,1.1015,-0.09,False
+2026,Beijing,Women 200m Freestyle,Women,200,Middle (200m),Freestyle,Freya COLBERT,GBR,110.68,0.66,Siobhan HAUGHEY,HKG,111.88,0.67,1.2,1.0874,0.01,False
+2026,Beijing,Men 400m Freestyle,Men,400,Distance (400-1500m),Freestyle,Samuel SHORT,AUS,214.16,0.65,Luke HOBSON,USA,215.37,0.76,1.21,0.5713,0.11,False
+2022,Melbourne,Men 400m IM,Men,400,Distance (400-1500m),IM,Matthew SATES,RSA,239.21,0.68,Alberto RAZZETTI,ITA,240.45,0.65,1.24,0.526,-0.03,False
+2022,Melbourne,Women 800m Freestyle,Women,800,Distance (400-1500m),Freestyle,Miyu NAMBA,JPN,492.98,0.71,Leah SMITH,USA,494.24,0.73,1.26,0.2603,0.02,False
+2024,Budapest,Men 800m Freestyle,Men,800,Distance (400-1500m),Freestyle,Ahmed JAOUADI,TUN,451.93,0.76,Sven SCHWARZ,GER,453.24,0.73,1.31,0.2907,-0.03,False
+2024,Budapest,Women 800m Freestyle,Women,800,Distance (400-1500m),Freestyle,Katie GRIMES,USA,485.9,0.67,Paige MADDEN,USA,487.22,0.76,1.32,0.2739,0.09,False
+2026,Beijing,Women 800m Freestyle,Women,800,Distance (400-1500m),Freestyle,Simona QUADARELLA,ITA,485.16,0.76,Agostina HEIN,ARG,486.49,0.74,1.33,0.282,-0.02,False
+2016,Windsor,Women 200m Backstroke,Women,200,Middle (200m),Backstroke,Emily SEEBOHM,AUS,122.65,0.72,Hilary CALDWELL,CAN,123.98,0.61,1.33,1.1011,-0.11,False
+2022,Melbourne,Women 100m Butterfly,Women,100,Sprint (50-100m),Butterfly,Louise HANSSON,SWE,54.87,0.71,Angelina KÖHLER,GER,56.2,0.71,1.33,2.4607,0.0,False
+2026,Beijing,Men 800m Freestyle,Men,800,Distance (400-1500m),Freestyle,Sven SCHWARZ,GER,446.92,0.73,Zhanshuo ZHANG,CHN,448.25,0.68,1.33,0.3001,-0.05,False
+2021,Abu Dhabi,Women 200m IM,Women,200,Middle (200m),IM,Kate DOUGLASS,USA,124.68,0.67,Melanie MARGALIS,USA,126.02,0.64,1.34,1.0781,-0.03,False
+2022,Melbourne,Women 400m Freestyle,Women,400,Distance (400-1500m),Freestyle,Leah SMITH,USA,239.78,0.71,Miyu NAMBA,JPN,241.13,0.75,1.35,0.5744,0.04,False
+2022,Melbourne,Women 200m IM,Women,200,Middle (200m),IM,Kaylee MCKEOWN,AUS,123.57,0.66,Marrit STEENBERGEN,NED,124.94,0.73,1.37,1.1218,0.07,False
+2026,Beijing,Women 400m Freestyle,Women,400,Distance (400-1500m),Freestyle,Bingjie LI,CHN,235.08,0.67,Agostina HEIN,ARG,236.47,0.72,1.39,0.6061,0.05,False
+2016,Windsor,Men 200m Butterfly,Men,200,Middle (200m),Butterfly,Daiya SETO,JPN,109.97,0.61,Aleksandr KHARLANOV,RUS,111.41,0.67,1.44,1.324,0.06,False
+2016,Windsor,Women 800m Freestyle,Women,800,Distance (400-1500m),Freestyle,Kiah MELVERTON,AUS,496.51,0.77,Ariarne TITMUS,AUS,497.95,0.76,1.44,0.2938,-0.01,False
+2026,Beijing,Women 400m IM,Women,400,Distance (400-1500m),IM,Agostina HEIN,ARG,262.66,0.73,Ellen WALSHE,IRL,264.13,0.69,1.47,0.5603,-0.04,False
+2016,Windsor,Women 200m IM,Women,200,Middle (200m),IM,Madisyn COX,USA,125.93,0.69,Emily SEEBOHM,AUS,127.41,0.72,1.48,1.2042,0.03,False
+2024,Budapest,Men 1500m Freestyle,Men,1500,Distance (400-1500m),Freestyle,Kuzey TUNCELLI,TUR,860.64,0.71,Damien JOLY,FRA,862.12,0.69,1.48,0.1728,-0.02,False
+2024,Budapest,Women 200m IM,Women,200,Middle (200m),IM,Abbie WOOD,GBR,122.75,0.66,Mary-Sophie HARVEY,CAN,124.3,0.68,1.55,1.2744,0.02,False
+2021,Abu Dhabi,Men 400m IM,Men,400,Distance (400-1500m),IM,Carson FOSTER,USA,237.99,0.7,Alberto RAZZETTI,ITA,239.57,0.66,1.58,0.6688,-0.04,False
+2024,Budapest,Men 400m IM,Men,400,Distance (400-1500m),IM,Alberto RAZZETTI,ITA,238.83,0.63,Kaito TABUCHI,JPN,240.43,0.63,1.6,0.6756,0.0,False
+2024,Budapest,Women 400m IM,Women,400,Distance (400-1500m),IM,Abbie WOOD,GBR,264.34,0.68,Mary-Sophie HARVEY,CAN,266.09,0.71,1.75,0.685,0.03,False
+2022,Melbourne,Men 1500m Freestyle,Men,1500,Distance (400-1500m),Freestyle,Henrik CHRISTIANSEN,NOR,864.08,0.75,Shogo TAKEDA,JPN,865.95,0.7,1.87,0.2182,-0.05,False
+2024,Budapest,Women 1500m Freestyle,Women,1500,Distance (400-1500m),Freestyle,Jillian COX,USA,941.29,0.68,Anastasiia KIRPICHNIKOVA,FRA,943.33,0.76,2.04,0.2206,0.08,False
+2022,Melbourne,Women 1500m Freestyle,Women,1500,Distance (400-1500m),Freestyle,Kensey MCMAHON,USA,949.15,0.75,Ke ZHANG,CHN,951.64,0.66,2.49,0.2702,-0.09,False
+2018,Hangzhou,Men 1500m Freestyle,Men,1500,Distance (400-1500m),Freestyle,Henrik CHRISTIANSEN,NOR,859.39,0.73,David AUBRY,FRA,863.44,0.79,4.05,0.477,0.06,False
+2026,Beijing,Men 1500m Freestyle,Men,1500,Distance (400-1500m),Freestyle,Sven SCHWARZ,GER,854.37,0.75,Ahmed JAOUADI,TUN,858.49,0.73,4.12,0.4851,-0.02,False
+2016,Windsor,Men 1500m Freestyle,Men,1500,Distance (400-1500m),Freestyle,Wojciech WOJDAK,POL,865.37,0.72,Anton IPSEN,DEN,871.53,0.7,6.16,0.72,-0.02,False
+2026,Beijing,Women 1500m Freestyle,Women,1500,Distance (400-1500m),Freestyle,Bingjie LI,CHN,923.79,0.68,Erika FAIRWEATHER,NZL,931.92,0.75,8.13,0.8941,0.07,False
+2021,Abu Dhabi,Men 1500m Freestyle,Men,1500,Distance (400-1500m),Freestyle,Mykhailo ROMANCHUK,UKR,851.47,0.77,Gregorio PALTRINIERI,ITA,861.0,0.77,9.53,1.1253,0.0,False

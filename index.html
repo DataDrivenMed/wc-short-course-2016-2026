@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Decade at 25 Meters: Era Evolution &amp; Dominance in World Short-Course Swimming Finals (2016–2026)</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --card: #F3EFE9;
+      --white: #FFFFFF;
+      --navy: #0F2942;
+      --teal: #1F7A8C;
+      --coral: #E05A47;
+      --gold: #C8963E;
+      --slate: #5C6F82;
+      --border: #E5E0D8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--navy);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .top-bar {
+      height: 5px;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--teal) 55%, var(--gold) 100%);
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+      line-height: 1.12;
+      font-weight: 700;
+      margin: 0 0 16px;
+      color: var(--navy);
+    }
+    .dek {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.25rem;
+      line-height: 1.48;
+      color: var(--slate);
+      margin: 0 0 24px;
+      max-width: 820px;
+    }
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.85rem;
+      color: var(--slate);
+      padding: 14px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 34px;
+    }
+    .meta-strip strong { color: var(--navy); }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+    .kpi-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 6px;
+      padding: 18px 20px;
+    }
+    .kpi-card.coral { border-top-color: var(--coral); }
+    .kpi-card.gold { border-top-color: var(--gold); }
+    .kpi-card.teal { border-top-color: var(--teal); }
+    .kpi-val {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .kpi-label {
+      font-size: 0.84rem;
+      color: var(--slate);
+      line-height: 1.35;
+    }
+    section {
+      margin-bottom: 58px;
+      padding-top: 12px;
+    }
+    .sec-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 4px;
+    }
+    h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.85rem;
+      line-height: 1.2;
+      margin: 0 0 14px;
+      color: var(--navy);
+    }
+    p {
+      max-width: 780px;
+      margin: 0 0 16px;
+      font-size: 1.01rem;
+      color: #1D354D;
+    }
+    .chart-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 22px 14px;
+      margin: 22px 0;
+      box-shadow: 0 2px 10px rgba(15,41,66,0.03);
+    }
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .chart-title {
+      font-weight: 700;
+      font-size: 1.08rem;
+      color: var(--navy);
+    }
+    .chart-sub {
+      font-size: 0.86rem;
+      color: var(--slate);
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    select {
+      font-family: inherit;
+      font-size: 0.85rem;
+      padding: 6px 10px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--navy);
+      font-weight: 500;
+    }
+    .callout {
+      background: var(--card);
+      border-left: 4px solid var(--gold);
+      padding: 16px 20px;
+      border-radius: 0 6px 6px 0;
+      margin: 20px 0;
+      max-width: 820px;
+      font-size: 0.95rem;
+    }
+    .callout strong { color: var(--navy); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin-top: 12px;
+    }
+    th {
+      text-align: left;
+      padding: 10px 10px;
+      border-bottom: 2px solid var(--navy);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    tr:hover td { background: #F7F3EC; }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .badge-coral { background: #FDECEA; color: var(--coral); }
+    .badge-gold { background: #FBF4E4; color: #9A6E1C; }
+    .badge-teal { background: #E6F3F5; color: var(--teal); }
+    .chart-footer {
+      font-size: 0.78rem;
+      color: var(--slate);
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chart-footer a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .chart-footer a:hover { text-decoration: underline; }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 18px;
+    }
+    .method-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px 26px;
+      font-size: 0.92rem;
+    }
+    .method-box h3 {
+      font-family: 'Newsreader', Georgia, serif;
+      margin-top: 0;
+      font-size: 1.35rem;
+    }
+    .method-box ul { padding-left: 20px; margin-bottom: 0; }
+    .method-box li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <div class="top-bar"></div>
+  <div class="container">
+    <div class="kicker">Sports Analytics &amp; Data Journalism Portfolio</div>
+    <h1>A Decade at 25 Meters: How Short-Course World Finals Got Faster, Wider, and More Ruthless (2016–2026)</h1>
+    <p class="dek">
+      An exhaustive analysis of 210 individual championship finals, 1,674 Top-8 finishes, and 66 relay finals across six consecutive World Aquatics Short-Course Championships — from Windsor 2016 to Beijing 2026.
+    </p>
+    <div class="meta-strip">
+      <span><strong>Editions:</strong> Windsor '16 · Hangzhou '18 · Abu Dhabi '21 · Melbourne '22 · Budapest '24 · Beijing '26</span>
+      <span><strong>Source:</strong> Official World Aquatics LENEX Files</span>
+      <span><strong>Standardization:</strong> Top-8 Finalists (accounting for Beijing 2026's 10-lane format)</span>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card coral">
+        <div class="kpi-val">28 of 34</div>
+        <div class="kpi-label">Windsor 2016 World Champions who would <strong>miss the podium</strong> in Beijing 2026 (7 finish outside the Top 8).</div>
+      </div>
+      <div class="kpi-card gold">
+        <div class="kpi-val">+2.64%</div>
+        <div class="kpi-label">Average Gold-medal speed gain from 2016 to 2026 — outpacing the median finalist (+2.18%) and stretching finals wider.</div>
+      </div>
+      <div class="kpi-card teal">
+        <div class="kpi-val">16 Medals</div>
+        <div class="kpi-label">Bronze medals literally <strong>lost on the starting block</strong> (7.8% of all finals; 15.2% in 50m sprints).</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">50.9%</div>
+        <div class="kpi-label">Top-3 nation share of individual medals in Beijing 2026 — a decade high (Medal HHI rose from 904 to 1,241).</div>
+      </div>
+    </div>
+
+    <!-- SECTION 1 -->
+    <section id="speed">
+      <div class="sec-num">01 · Speed Inflation &amp; The Time-Travel Test</div>
+      <h2>Yesterday's World Champion Is Today's 7th-Place Finalist</h2>
+      <p>
+        Between Windsor 2016 and Beijing 2026, short-course swimming experienced a structural leap in speed. Across the 34 individual events contested at all six championships, <strong>33 of 34 Gold-medal times were faster in 2026 than in 2016</strong>.
+      </p>
+      <p>
+        To make that leap intuitive, we ran the <strong>Time-Travel Test</strong>: dropping every Windsor 2016 Gold-medal time directly into the Beijing 2026 final. Only <strong>one</strong> 2016 champion still wins Gold — <strong>Katinka Hosszú</strong> in the Women's 400m IM (4:21.67 vs. Jenna Forrester's 4:22.36). Twenty-eight miss the podium entirely, and <strong>seven</strong> — including Men's 50m Free, Men's 100m Free, and Women's 100m Free — don't even crack the Top 8.
+      </p>
+
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Interactive Time-Travel Explorer (34 Matched Events, 2016 → 2026)</div>
+            <div class="chart-sub">Hover any bar for 2016 vs. 2026 champions, exact times, and simulated 2026 finish.</div>
+          </div>
+          <div class="controls">
+            <select id="genderFilter">
+              <option value="ALL">All Genders</option>
+              <option value="Men">Men Only</option>
+              <option value="Women">Women Only</option>
+            </select>
+            <select id="strokeFilter">
+              <option value="ALL">All Strokes</option>
+              <option value="Freestyle">Freestyle</option>
+              <option value="Backstroke">Backstroke</option>
+              <option value="Breaststroke">Breaststroke</option>
+              <option value="Butterfly">Butterfly</option>
+              <option value="IM">IM</option>
+            </select>
+          </div>
+        </div>
+        <div id="plot-speed" style="height: 540px;"></div>
+        <div class="chart-footer">
+          <span>Color: Coral = 2016 Gold outside 2026 Top 8 · Gold = Still wins Gold · Teal = Places 2–8</span>
+          <a href="outputs/charts/01_speed_inflation_time_travel.png" target="_blank">Open 300-DPI PNG ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="compression">
+      <div class="sec-num">02 · The Compression Paradox</div>
+      <h2>Why 2024–2026 Finals Stretched Back Open</h2>
+      <p>
+        Conventional wisdom says that as global depth improves, championship finals get tighter. The data reveals a fascinating reversal: finals compressed steadily from 2018 (3.74% 1st-to-8th spread) down to their tightest point in <strong>Melbourne 2022 (2.92%)</strong> — and then <strong>snapped back open to 3.72% in Budapest 2024 and 3.89% in Beijing 2026</strong>, the widest spreads of the decade.
+      </p>
+      <p>
+        Why? Because Gold is outrunning the field. Through 2022, the median finalist was improving slightly faster than Gold. In 2024 and 2026, a wave of generational superstars pushed Gold-medal speed to <strong>+2.64%</strong> over 2016 while the median finalist reached <strong>+2.18%</strong> — a 0.46 percentage-point divergence that doubled Podium Spread from 0.62% (2021) to 1.60% (2026).
+      </p>
+      <div class="callout">
+        <strong>Methodological Note — Beijing's 10-Lane Experiment:</strong> Beijing 2026 expanded all 32 non-distance individual finals to <strong>10 lanes (Lanes 0–9)</strong>. To prevent 9th and 10th place from artificially inflating 2026's spread, every compression metric here standardizes on Top-8 finishers. Notably, across <strong>65 starts from Lanes 0 &amp; 9 in Beijing 2026, zero swimmers won a medal</strong>.
+      </div>
+      <div class="two-col">
+        <div class="chart-card">
+          <div class="chart-title">Gold vs. Median Finalist Speed Gain (%)</div>
+          <div class="chart-sub">34-event matched panel indexed to 2016 = 0%</div>
+          <div id="plot-yearly-speed" style="height: 330px;"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">Finals Compression (1st–8th) &amp; Podium Spread (1st–3rd)</div>
+          <div class="chart-sub">Median % spread over winning time (Top-8 standardized)</div>
+          <div id="plot-comp" style="height: 330px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section id="outliers">
+      <div class="sec-num">03 · The Field-Breaker Z-Score</div>
+      <h2>Ranking the Decade's Most Statistically Absurd Wins</h2>
+      <p>
+        Comparing a 0.50-second blowout in a 50m freestyle to a 6-second rout in a 400m IM requires scale-free normalization. We introduce the <strong>Field-Breaker Z-Score</strong>: how many standard deviations faster the winner swam than the mean of places 2 through 8 in that exact final.
+      </p>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Top 15 Field-Breaking Individual Finals (2016–2026)</div>
+            <div class="chart-sub">Evaluated across all 210 individual finals · Z = (mean(T₂..T₈) − T₁) / SD(T₂..T₈)</div>
+          </div>
+        </div>
+        <div id="plot-fb" style="height: 460px;"></div>
+        <div class="chart-footer">
+          <span>Van Mathias (2026 100 Br, Z=7.32) and Lilly King (2022 100 Br, Z=7.18) lead the decade.</span>
+          <a href="outputs/charts/03_field_breaker_zscores.png" target="_blank">Open 300-DPI PNG ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section id="heartbreak">
+      <div class="sec-num">04 · The Heartbreak Index</div>
+      <h2>1 in 4 Bronze Medals Decided by ≤0.10s — and 16 Lost on the Block</h2>
+      <p>
+        Fourth place is the loneliest finish in sport. Across 204 individual finals with an unshared bronze medal, the median gap between 3rd and 4th was just <strong>0.275 seconds</strong>. Fifty-three finals (<strong>26.0%</strong>) were decided by 0.10 seconds or less, and <strong>eight medals</strong> were settled by a single hundredth (0.01s).
+      </p>
+      <p>
+        Even more striking: in <strong>16 finals (7.8%)</strong> — and <strong>15.2% of all 50m sprints</strong> — the 4th-place swimmer actually swam faster in the water than the bronze medalist, losing the podium purely because their reaction time off the starting block was slower than the final margin.
+      </p>
+      <div class="chart-card">
+        <div class="chart-title">All 16 Block-Decided Bronze Heartbreaks (2016–2026)</div>
+        <div class="chart-sub">Finals where 0 &lt; (T₄th − T₃rd) ≤ (RT₄th − RT₃rd)</div>
+        <div style="overflow-x:auto;">
+          <table id="block-table">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Event</th>
+                <th>Bronze (3rd)</th>
+                <th>4th Place</th>
+                <th>Finish Margin</th>
+                <th>RT Deficit (4th − 3rd)</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="chart-footer">
+          <span>In every row above, matching the bronze medalist's reaction time would have tied or won the medal.</span>
+          <a href="outputs/charts/04_heartbreak_index.png" target="_blank">Open 300-DPI PNG ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section id="age-nations">
+      <div class="sec-num">05 · Demographics &amp; Geopolitics</div>
+      <h2>The 3.5-Year Sprint Age Premium — and Podium Re-Concentration</h2>
+      <p>
+        Short-course swimming rewards explosive wall power and technical craft that take years to master. Across all six editions, <strong>Men's Sprint (50–100m) Gold medalists averaged 25.75 years old</strong> — a full 3.5 years older than Women's Distance Gold medalists (22.22y). After a brief post-Paris youth wave in Budapest 2024 (Gold avg 22.27y), Beijing 2026 snapped back to <strong>24.00y</strong> with the lowest teenager share of the decade (12.2%).
+      </p>
+      <p>
+        Geopolitically, the data upends another common assumption: while global participation in finals broadened (<strong>34 finalist nations in 2016 → 39 in 2026</strong>), podium hardware <strong>re-concentrated</strong>. The Medal Herfindahl-Hirschman Index (HHI) climbed from <strong>904</strong> in 2016 to <strong>1,241</strong> in 2026, as the Top-3 medal-winning nations crossed <strong>50.9%</strong> of all individual medals for the first time.
+      </p>
+      <div class="two-col">
+        <div class="chart-card">
+          <div class="chart-title">Mean Age Trajectory (Gold vs. All Finalists)</div>
+          <div class="chart-sub">Exact age on race date across 1,674 Top-8 finishes</div>
+          <div id="plot-age" style="height: 330px;"></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">Medal Concentration (HHI) &amp; Top-3 Nation Share</div>
+          <div class="chart-sub">Higher HHI = more concentrated podium hardware</div>
+          <div id="plot-hhi" style="height: 330px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section id="relays">
+      <div class="sec-num">06 · Bonus Relay Craft</div>
+      <h2>Flying Starts Buy 0.33s in 50s — and the 200m Leadoff Paradox</h2>
+      <p>
+        Across 66 relay finals and 2,116 individual legs, comparing flat-start leadoffs (Leg 1) to flying-start legs (Legs 2–4) in single-gender freestyle relays reveals a sharp tactical divide. In <strong>4×50m Free</strong>, flying legs average <strong>0.33s faster for Men</strong> and <strong>0.28s faster for Women</strong>. In <strong>4×100m Free</strong>, the net edge narrows to 0.13–0.14s (though Women's anchors surge 0.27s faster than leadoffs).
+      </p>
+      <p>
+        Then comes the <strong>200m Leadoff Paradox</strong>: in 4×200m Free relays, flying legs are actually <strong>0.33s to 0.36s SLOWER</strong> than Leg 1! Coaches overwhelmingly deploy their #1 fastest 200m swimmer on Leg 1 to grab clean water and chase records — a lineup-stacking effect so strong that it completely overwhelms the flying-start advantage. Meanwhile, relay exchange risk-taking hit decade highs in 2024–2026, with ~10% of all exchanges clocking under 0.10s (and legal takeovers touching the −0.03s DQ razor's edge).
+      </p>
+      <div class="chart-card">
+        <div class="chart-title">Flat Leadoff vs. Flying-Start Split Advantage (Men &amp; Women Free Relays)</div>
+        <div class="chart-sub">Positive = Flying legs (2–4) faster than Leg 1 · Negative = Leadoff stacking outweighs flying start</div>
+        <div id="plot-relay" style="height: 340px;"></div>
+        <div class="chart-footer">
+          <span>Source: 66 Relay Finals (2016–2026) | Single-gender Freestyle relays</span>
+          <a href="outputs/charts/07_relay_flying_start_paradox.png" target="_blank">Open 300-DPI PNG ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODOLOGY -->
+    <section id="methodology">
+      <div class="method-box">
+        <h3>Methodology &amp; Reproducibility Notes</h3>
+        <ul>
+          <li><strong>Data Ingestion:</strong> Parsed directly from official World Aquatics LENEX XML/LEF files (2016 Windsor, 2018 Hangzhou, 2021 Abu Dhabi, 2022 Melbourne, 2024 Budapest, 2026 Beijing) via <code>src/parse_lenex.py</code>.</li>
+          <li><strong>Finals Standardization:</strong> Includes all individual <code>FIN</code> rounds plus Top-8 ranked finishers from <code>FHT</code> timed-final distance events (800m/1500m Free, 2022–2026). Because Beijing 2026 contested 10-lane individual finals (Lanes 0–9), all cross-era compression, Z-score, age, and nation metrics standardize on Top-8 finishers (<code>place &lt;= 8</code>).</li>
+          <li><strong>34-Event Matched Panel:</strong> Men's 800m Free and Women's 1500m Free were added in 2022. Longitudinal 2016→2026 speed inflation and Time-Travel comparisons use the 34 individual events present at all six championships.</li>
+          <li><strong>Reaction Times:</strong> LENEX stores reaction times in signed hundredths of a second (e.g., <code>+64</code> = 0.64s, <code>-03</code> = −0.03s). Block-Decided Heartbreaks require valid reaction times for both 3rd and 4th place and an unshared bronze medal.</li>
+          <li><strong>Nation Codes:</strong> Official meet LENEX nation codes are preserved as reported (e.g., <code>RUS</code> in 2016/2018/2026, <code>RSF</code> in 2021, <code>NAB</code> in 2024).</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const D = {"speed": [{"event_name": "Men 50m Freestyle", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "winner_2016": "Jesse PUTS", "nation_2016": "NED", "t16_gold": 21.1, "winner_2026": "Cameron MCEVOY", "nation_2026": "AUS", "t26_gold": 20.12, "gold_gain_pct": 4.645, "median_gain_pct": 3.171, "eighth_gain_pct": 2.749, "t16_gold_place_in_2026": 9, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": true}, {"event_name": "Women 100m Freestyle", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "winner_2016": "Brittany ELMSLIE", "nation_2016": "AUS", "t16_gold": 51.81, "winner_2026": "Kate DOUGLASS", "nation_2026": "USA", "t26_gold": 49.47, "gold_gain_pct": 4.517, "median_gain_pct": 2.133, "eighth_gain_pct": 2.275, "t16_gold_place_in_2026": 9, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": true}, {"event_name": "Women 50m Freestyle", "gender_label": "Women", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "winner_2016": "Ranomi KROMOWIDJOJO", "nation_2016": "NED", "t16_gold": 23.6, "winner_2026": "Kate DOUGLASS", "nation_2026": "USA", "t26_gold": 22.57, "gold_gain_pct": 4.364, "median_gain_pct": 2.519, "eighth_gain_pct": 2.941, "t16_gold_place_in_2026": 6, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 200m IM", "gender_label": "Men", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "IM", "winner_2016": "Shun WANG", "nation_2016": "CHN", "t16_gold": 111.74, "winner_2026": "L\u00e9on MARCHAND", "nation_2026": "FRA", "t26_gold": 106.98, "gold_gain_pct": 4.26, "median_gain_pct": 2.46, "eighth_gain_pct": 2.945, "t16_gold_place_in_2026": 7, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 100m Freestyle", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "winner_2016": "Simonas BILIS", "nation_2016": "LTU", "t16_gold": 46.58, "winner_2026": "Egor KORNEV", "nation_2026": "RUS", "t26_gold": 44.66, "gold_gain_pct": 4.122, "median_gain_pct": 3.826, "eighth_gain_pct": 3.394, "t16_gold_place_in_2026": 9, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": true}, {"event_name": "Women 800m Freestyle", "gender_label": "Women", "distance": 800, "distance_tier": "Distance (400-1500m)", "stroke_label": "Freestyle", "winner_2016": "Leah SMITH", "nation_2016": "USA", "t16_gold": 490.17, "winner_2026": "Lani PALLISTER", "nation_2026": "AUS", "t26_gold": 471.7, "gold_gain_pct": 3.768, "median_gain_pct": 2.287, "eighth_gain_pct": 4.406, "t16_gold_place_in_2026": 6, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 200m Breaststroke", "gender_label": "Women", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Breaststroke", "winner_2016": "Molly RENSHAW", "nation_2016": "GBR", "t16_gold": 138.51, "winner_2026": "Kate DOUGLASS", "nation_2026": "USA", "t26_gold": 133.32, "gold_gain_pct": 3.747, "median_gain_pct": 1.415, "eighth_gain_pct": 2.107, "t16_gold_place_in_2026": 6, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 50m Butterfly", "gender_label": "Women", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Butterfly", "winner_2016": "Jeanette OTTESEN", "nation_2016": "DEN", "t16_gold": 24.92, "winner_2026": "Gretchen WALSH", "nation_2026": "USA", "t26_gold": 24.01, "gold_gain_pct": 3.652, "median_gain_pct": 2.388, "eighth_gain_pct": 2.728, "t16_gold_place_in_2026": 7, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 50m Backstroke", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "winner_2016": "Junya KOGA", "nation_2016": "JPN", "t16_gold": 22.85, "winner_2026": "Pieter COETZE", "nation_2026": "RSA", "t26_gold": 22.02, "gold_gain_pct": 3.632, "median_gain_pct": 3.306, "eighth_gain_pct": 2.974, "t16_gold_place_in_2026": 9, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": true}, {"event_name": "Men 100m IM", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "IM", "winner_2016": "Michael ANDREW", "nation_2016": "USA", "t16_gold": 51.84, "winner_2026": "Egor KORNEV", "nation_2026": "RUS", "t26_gold": 49.96, "gold_gain_pct": 3.627, "median_gain_pct": 2.305, "eighth_gain_pct": 2.889, "t16_gold_place_in_2026": 9, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": true}, {"event_name": "Women 400m Freestyle", "gender_label": "Women", "distance": 400, "distance_tier": "Distance (400-1500m)", "stroke_label": "Freestyle", "winner_2016": "Leah SMITH", "nation_2016": "USA", "t16_gold": 237.78, "winner_2026": "Lani PALLISTER", "nation_2026": "AUS", "t26_gold": 229.35, "gold_gain_pct": 3.545, "median_gain_pct": 1.963, "eighth_gain_pct": 2.675, "t16_gold_place_in_2026": 7, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 100m Backstroke", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "winner_2016": "Mitchell LARKIN", "nation_2016": "AUS", "t16_gold": 49.65, "winner_2026": "Pieter COETZE", "nation_2026": "RSA", "t26_gold": 47.89, "gold_gain_pct": 3.545, "median_gain_pct": 2.728, "eighth_gain_pct": 1.904, "t16_gold_place_in_2026": 7, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 100m Butterfly", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Butterfly", "winner_2016": "Katinka HOSSZU", "nation_2016": "HUN", "t16_gold": 55.12, "winner_2026": "Gretchen WALSH", "nation_2026": "USA", "t26_gold": 53.2, "gold_gain_pct": 3.483, "median_gain_pct": 2.172, "eighth_gain_pct": 2.502, "t16_gold_place_in_2026": 5, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 100m Backstroke", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "winner_2016": "Katinka HOSSZU", "nation_2016": "HUN", "t16_gold": 55.54, "winner_2026": "Claire CURZAN", "nation_2026": "USA", "t26_gold": 53.63, "gold_gain_pct": 3.439, "median_gain_pct": 1.228, "eighth_gain_pct": 1.03, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 200m Backstroke", "gender_label": "Women", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Backstroke", "winner_2016": "Katinka HOSSZU", "nation_2016": "HUN", "t16_gold": 120.79, "winner_2026": "Claire CURZAN", "nation_2026": "USA", "t26_gold": 116.85, "gold_gain_pct": 3.262, "median_gain_pct": 2.648, "eighth_gain_pct": 3.128, "t16_gold_place_in_2026": 5, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 100m Breaststroke", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Breaststroke", "winner_2016": "Marco KOCH", "nation_2016": "GER", "t16_gold": 56.77, "winner_2026": "Van MATHIAS", "nation_2026": "USA", "t26_gold": 55.0, "gold_gain_pct": 3.118, "median_gain_pct": 1.849, "eighth_gain_pct": 1.885, "t16_gold_place_in_2026": 9, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": true}, {"event_name": "Men 50m Butterfly", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Butterfly", "winner_2016": "Chad LE CLOS", "nation_2016": "RSA", "t16_gold": 21.98, "winner_2026": "Egor KORNEV", "nation_2026": "RUS", "t26_gold": 21.31, "gold_gain_pct": 3.048, "median_gain_pct": 3.857, "eighth_gain_pct": 4.203, "t16_gold_place_in_2026": 9, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": true}, {"event_name": "Men 200m Backstroke", "gender_label": "Men", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Backstroke", "winner_2016": "Radoslaw KAWECKI", "nation_2016": "POL", "t16_gold": 107.63, "winner_2026": "Hubert KOS", "nation_2026": "HUN", "t26_gold": 104.4, "gold_gain_pct": 3.001, "median_gain_pct": 0.7, "eighth_gain_pct": 1.821, "t16_gold_place_in_2026": 3, "still_wins_gold": false, "still_medals": true, "misses_podium": false, "outside_top8": false}, {"event_name": "Women 50m Backstroke", "gender_label": "Women", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "winner_2016": "Etiene MEDEIROS", "nation_2016": "BRA", "t16_gold": 25.82, "winner_2026": "Sara CURTIS", "nation_2026": "ITA", "t26_gold": 25.05, "gold_gain_pct": 2.982, "median_gain_pct": 1.587, "eighth_gain_pct": 1.323, "t16_gold_place_in_2026": 5, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 400m IM", "gender_label": "Men", "distance": 400, "distance_tier": "Distance (400-1500m)", "stroke_label": "IM", "winner_2016": "Daiya SETO", "nation_2016": "JPN", "t16_gold": 239.24, "winner_2026": "L\u00e9on MARCHAND", "nation_2026": "FRA", "t26_gold": 232.23, "gold_gain_pct": 2.93, "median_gain_pct": 2.055, "eighth_gain_pct": 1.004, "t16_gold_place_in_2026": 6, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 100m IM", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "IM", "winner_2016": "Katinka HOSSZU", "nation_2016": "HUN", "t16_gold": 57.24, "winner_2026": "Gretchen WALSH", "nation_2026": "USA", "t26_gold": 55.89, "gold_gain_pct": 2.358, "median_gain_pct": 1.749, "eighth_gain_pct": 2.401, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 200m Butterfly", "gender_label": "Men", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Butterfly", "winner_2016": "Chad LE CLOS", "nation_2016": "RSA", "t16_gold": 108.76, "winner_2026": "L\u00e9on MARCHAND", "nation_2026": "FRA", "t26_gold": 106.3, "gold_gain_pct": 2.262, "median_gain_pct": 2.397, "eighth_gain_pct": 2.605, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 50m Breaststroke", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Breaststroke", "winner_2016": "Cameron VAN DER BURGH", "nation_2016": "RSA", "t16_gold": 25.64, "winner_2026": "Emre SAKCI", "nation_2026": "TUR", "t26_gold": 25.14, "gold_gain_pct": 1.95, "median_gain_pct": 1.61, "eighth_gain_pct": 1.108, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 200m IM", "gender_label": "Women", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "IM", "winner_2016": "Katinka HOSSZU", "nation_2016": "HUN", "t16_gold": 122.9, "winner_2026": "Kate DOUGLASS", "nation_2026": "USA", "t26_gold": 120.55, "gold_gain_pct": 1.912, "median_gain_pct": 3.017, "eighth_gain_pct": 2.939, "t16_gold_place_in_2026": 3, "still_wins_gold": false, "still_medals": true, "misses_podium": false, "outside_top8": false}, {"event_name": "Men 200m Freestyle", "gender_label": "Men", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Freestyle", "winner_2016": "Taehwan PARK", "nation_2016": "KOR", "t16_gold": 101.03, "winner_2026": "Luke HOBSON", "nation_2026": "USA", "t26_gold": 99.39, "gold_gain_pct": 1.623, "median_gain_pct": 1.337, "eighth_gain_pct": 1.495, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 200m Butterfly", "gender_label": "Women", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Butterfly", "winner_2016": "Katinka HOSSZU", "nation_2016": "HUN", "t16_gold": 122.15, "winner_2026": "Regan SMITH", "nation_2026": "USA", "t26_gold": 120.26, "gold_gain_pct": 1.547, "median_gain_pct": 2.692, "eighth_gain_pct": 2.782, "t16_gold_place_in_2026": 5, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 400m Freestyle", "gender_label": "Men", "distance": 400, "distance_tier": "Distance (400-1500m)", "stroke_label": "Freestyle", "winner_2016": "Taehwan PARK", "nation_2016": "KOR", "t16_gold": 214.59, "winner_2026": "Zhanshuo ZHANG", "nation_2026": "CHN", "t26_gold": 211.81, "gold_gain_pct": 1.295, "median_gain_pct": 1.452, "eighth_gain_pct": 2.616, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 200m Freestyle", "gender_label": "Women", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Freestyle", "winner_2016": "Federica PELLEGRINI", "nation_2016": "ITA", "t16_gold": 111.73, "winner_2026": "Lani PALLISTER", "nation_2026": "AUS", "t26_gold": 110.35, "gold_gain_pct": 1.235, "median_gain_pct": 1.426, "eighth_gain_pct": 1.515, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 50m Breaststroke", "gender_label": "Women", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Breaststroke", "winner_2016": "Lilly KING", "nation_2016": "USA", "t16_gold": 28.92, "winner_2026": "Qianting TANG", "nation_2026": "CHN", "t26_gold": 28.59, "gold_gain_pct": 1.141, "median_gain_pct": 2.639, "eighth_gain_pct": 3.186, "t16_gold_place_in_2026": 2, "still_wins_gold": false, "still_medals": true, "misses_podium": false, "outside_top8": false}, {"event_name": "Men 1500m Freestyle", "gender_label": "Men", "distance": 1500, "distance_tier": "Distance (400-1500m)", "stroke_label": "Freestyle", "winner_2016": "Taehwan PARK", "nation_2016": "KOR", "t16_gold": 855.51, "winner_2026": "Samuel SHORT", "nation_2026": "AUS", "t26_gold": 849.38, "gold_gain_pct": 0.717, "median_gain_pct": 1.344, "eighth_gain_pct": 1.165, "t16_gold_place_in_2026": 4, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Women 100m Breaststroke", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Breaststroke", "winner_2016": "Alia ATKINSON", "nation_2016": "JAM", "t16_gold": 63.03, "winner_2026": "Qianting TANG", "nation_2026": "CHN", "t26_gold": 62.62, "gold_gain_pct": 0.65, "median_gain_pct": 1.63, "eighth_gain_pct": 1.649, "t16_gold_place_in_2026": 2, "still_wins_gold": false, "still_medals": true, "misses_podium": false, "outside_top8": false}, {"event_name": "Men 100m Butterfly", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Butterfly", "winner_2016": "Chad LE CLOS", "nation_2016": "RSA", "t16_gold": 48.08, "winner_2026": "Maxime GROUSSET", "nation_2026": "FRA", "t26_gold": 47.8, "gold_gain_pct": 0.582, "median_gain_pct": 3.583, "eighth_gain_pct": 3.9, "t16_gold_place_in_2026": 5, "still_wins_gold": false, "still_medals": false, "misses_podium": true, "outside_top8": false}, {"event_name": "Men 200m Breaststroke", "gender_label": "Men", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "Breaststroke", "winner_2016": "Marco KOCH", "nation_2016": "GER", "t16_gold": 121.21, "winner_2026": "Noah CAKIR", "nation_2026": "USA", "t26_gold": 120.99, "gold_gain_pct": 0.182, "median_gain_pct": 1.437, "eighth_gain_pct": 1.994, "t16_gold_place_in_2026": 3, "still_wins_gold": false, "still_medals": true, "misses_podium": false, "outside_top8": false}, {"event_name": "Women 400m IM", "gender_label": "Women", "distance": 400, "distance_tier": "Distance (400-1500m)", "stroke_label": "IM", "winner_2016": "Katinka HOSSZU", "nation_2016": "HUN", "t16_gold": 261.67, "winner_2026": "Jenna FORRESTER", "nation_2026": "AUS", "t26_gold": 262.36, "gold_gain_pct": -0.264, "median_gain_pct": 1.2, "eighth_gain_pct": 3.251, "t16_gold_place_in_2026": 1, "still_wins_gold": true, "still_medals": true, "misses_podium": false, "outside_top8": false}], "yearly_speed": [{"year": 2016, "city": "Windsor", "avg_gold_gain_vs_2016_pct": 0.0, "avg_median_gain_vs_2016_pct": 0.0, "avg_finalist_points": 905.1, "avg_gold_points": 957.2}, {"year": 2018, "city": "Hangzhou", "avg_gold_gain_vs_2016_pct": 0.661, "avg_median_gain_vs_2016_pct": 0.708, "avg_finalist_points": 917.8, "avg_gold_points": 970.7}, {"year": 2021, "city": "Abu Dhabi", "avg_gold_gain_vs_2016_pct": 0.421, "avg_median_gain_vs_2016_pct": 0.939, "avg_finalist_points": 916.4, "avg_gold_points": 958.0}, {"year": 2022, "city": "Melbourne", "avg_gold_gain_vs_2016_pct": 0.99, "avg_median_gain_vs_2016_pct": 1.174, "avg_finalist_points": 924.2, "avg_gold_points": 971.7}, {"year": 2024, "city": "Budapest", "avg_gold_gain_vs_2016_pct": 2.041, "avg_median_gain_vs_2016_pct": 1.646, "avg_finalist_points": 934.9, "avg_gold_points": 999.3}, {"year": 2026, "city": "Beijing", "avg_gold_gain_vs_2016_pct": 2.643, "avg_median_gain_vs_2016_pct": 2.18, "avg_finalist_points": 952.2, "avg_gold_points": 1017.7}], "comp_yr": [{"year": 2016, "city": "Windsor", "med_fci": 3.446, "med_pod": 1.266}, {"year": 2018, "city": "Hangzhou", "med_fci": 3.74, "med_pod": 1.54}, {"year": 2021, "city": "Abu Dhabi", "med_fci": 3.247, "med_pod": 0.621}, {"year": 2022, "city": "Melbourne", "med_fci": 2.923, "med_pod": 1.076}, {"year": 2024, "city": "Budapest", "med_fci": 3.715, "med_pod": 1.542}, {"year": 2026, "city": "Beijing", "med_fci": 3.89, "med_pod": 1.602}], "fb_top15": [{"year": 2026, "city": "Beijing", "event_name": "Men 100m Breaststroke", "gender_label": "Men", "distance": 100, "stroke_label": "Breaststroke", "athlete_name": "Van MATHIAS", "nation": "USA", "swimtime_sec": 55.0, "swimtime_fmt": "55.00", "points": 1015.0, "runner_up": "Emre SAKCI", "runner_up_time": 55.78, "lead_over_2nd_sec": 0.78, "lead_over_2nd_pct": 1.418, "rest_mean_sec": 56.04, "rest_std_sec": 0.142, "field_breaker_z": 7.318}, {"year": 2022, "city": "Melbourne", "event_name": "Women 100m Breaststroke", "gender_label": "Women", "distance": 100, "stroke_label": "Breaststroke", "athlete_name": "Lilly KING", "nation": "USA", "swimtime_sec": 62.67, "swimtime_fmt": "1:02.67", "points": 985.0, "runner_up": "Tes SCHOUTEN", "runner_up_time": 63.9, "lead_over_2nd_sec": 1.23, "lead_over_2nd_pct": 1.963, "rest_mean_sec": 64.15, "rest_std_sec": 0.206, "field_breaker_z": 7.181}, {"year": 2022, "city": "Melbourne", "event_name": "Women 50m Freestyle", "gender_label": "Women", "distance": 50, "stroke_label": "Freestyle", "athlete_name": "Emma MCKEON", "nation": "AUS", "swimtime_sec": 23.04, "swimtime_fmt": "23.04", "points": 985.0, "runner_up": "Katarzyna WASICK", "runner_up_time": 23.55, "lead_over_2nd_sec": 0.51, "lead_over_2nd_pct": 2.214, "rest_mean_sec": 23.72, "rest_std_sec": 0.104, "field_breaker_z": 6.563}, {"year": 2026, "city": "Beijing", "event_name": "Women 50m Butterfly", "gender_label": "Women", "distance": 50, "stroke_label": "Butterfly", "athlete_name": "Gretchen WALSH", "nation": "USA", "swimtime_sec": 24.01, "swimtime_fmt": "24.01", "points": 1046.0, "runner_up": "Sara JUNEVIK", "runner_up_time": 24.61, "lead_over_2nd_sec": 0.6, "lead_over_2nd_pct": 2.499, "rest_mean_sec": 24.79, "rest_std_sec": 0.127, "field_breaker_z": 6.163}, {"year": 2018, "city": "Hangzhou", "event_name": "Women 100m Butterfly", "gender_label": "Women", "distance": 100, "stroke_label": "Butterfly", "athlete_name": "Kelsi DAHLIA", "nation": "USA", "swimtime_sec": 55.01, "swimtime_fmt": "55.01", "points": 978.0, "runner_up": "Kendyl STEWART", "runner_up_time": 56.22, "lead_over_2nd_sec": 1.21, "lead_over_2nd_pct": 2.2, "rest_mean_sec": 56.55, "rest_std_sec": 0.269, "field_breaker_z": 5.72}, {"year": 2024, "city": "Budapest", "event_name": "Men 200m Backstroke", "gender_label": "Men", "distance": 200, "stroke_label": "Backstroke", "athlete_name": "Hubert KOS", "nation": "HUN", "swimtime_sec": 105.65, "swimtime_fmt": "1:45.65", "points": 999.0, "runner_up": "Lorenzo MORA", "runner_up_time": 108.96, "lead_over_2nd_sec": 3.31, "lead_over_2nd_pct": 3.133, "rest_mean_sec": 110.56, "rest_std_sec": 0.943, "field_breaker_z": 5.203}, {"year": 2018, "city": "Hangzhou", "event_name": "Men 400m IM", "gender_label": "Men", "distance": 400, "stroke_label": "IM", "athlete_name": "Daiya SETO", "nation": "JPN", "swimtime_sec": 236.43, "swimtime_fmt": "3:56.43", "points": 988.0, "runner_up": "Thomas FRASER-HOLMES", "runner_up_time": 242.74, "lead_over_2nd_sec": 6.31, "lead_over_2nd_pct": 2.669, "rest_mean_sec": 245.26, "rest_std_sec": 1.79, "field_breaker_z": 4.935}, {"year": 2021, "city": "Abu Dhabi", "event_name": "Men 50m Backstroke", "gender_label": "Men", "distance": 50, "stroke_label": "Backstroke", "athlete_name": "Kliment KOLESNIKOV", "nation": "RSF", "swimtime_sec": 22.66, "swimtime_fmt": "22.66", "points": 942.0, "runner_up": "Christian DIENER", "runner_up_time": 22.9, "lead_over_2nd_sec": 0.24, "lead_over_2nd_pct": 1.059, "rest_mean_sec": 22.96, "rest_std_sec": 0.064, "field_breaker_z": 4.724}, {"year": 2018, "city": "Hangzhou", "event_name": "Women 50m Freestyle", "gender_label": "Women", "distance": 50, "stroke_label": "Freestyle", "athlete_name": "Ranomi KROMOWIDJOJO", "nation": "NED", "swimtime_sec": 23.19, "swimtime_fmt": "23.19", "points": 966.0, "runner_up": "Femke HEEMSKERK", "runner_up_time": 23.67, "lead_over_2nd_sec": 0.48, "lead_over_2nd_pct": 2.07, "rest_mean_sec": 23.91, "rest_std_sec": 0.161, "field_breaker_z": 4.495}, {"year": 2024, "city": "Budapest", "event_name": "Men 100m Butterfly", "gender_label": "Men", "distance": 100, "stroke_label": "Butterfly", "athlete_name": "No\u00e8 PONTI", "nation": "SUI", "swimtime_sec": 47.71, "swimtime_fmt": "47.71", "points": 1004.0, "runner_up": "Maxime GROUSSET", "runner_up_time": 48.57, "lead_over_2nd_sec": 0.86, "lead_over_2nd_pct": 1.803, "rest_mean_sec": 49.06, "rest_std_sec": 0.303, "field_breaker_z": 4.453}, {"year": 2026, "city": "Beijing", "event_name": "Women 800m Freestyle", "gender_label": "Women", "distance": 800, "stroke_label": "Freestyle", "athlete_name": "Lani PALLISTER", "nation": "AUS", "swimtime_sec": 471.7, "swimtime_fmt": "7:51.70", "points": 1036.0, "runner_up": "Bingjie LI", "runner_up_time": 483.25, "lead_over_2nd_sec": 11.55, "lead_over_2nd_pct": 2.449, "rest_mean_sec": 488.71, "rest_std_sec": 3.848, "field_breaker_z": 4.422}, {"year": 2024, "city": "Budapest", "event_name": "Men 50m Freestyle", "gender_label": "Men", "distance": 50, "stroke_label": "Freestyle", "athlete_name": "Jordan CROOKS", "nation": "CAY", "swimtime_sec": 20.19, "swimtime_fmt": "20.19", "points": 995.0, "runner_up": "Guilherme SANTOS", "runner_up_time": 20.57, "lead_over_2nd_sec": 0.38, "lead_over_2nd_pct": 1.882, "rest_mean_sec": 20.77, "rest_std_sec": 0.132, "field_breaker_z": 4.381}, {"year": 2022, "city": "Melbourne", "event_name": "Women 1500m Freestyle", "gender_label": "Women", "distance": 1500, "stroke_label": "Freestyle", "athlete_name": "Lani PALLISTER", "nation": "AUS", "swimtime_sec": 921.43, "swimtime_fmt": "15:21.43", "points": 988.0, "runner_up": "Miyu NAMBA", "runner_up_time": 946.76, "lead_over_2nd_sec": 25.33, "lead_over_2nd_pct": 2.749, "rest_mean_sec": 954.43, "rest_std_sec": 7.614, "field_breaker_z": 4.334}, {"year": 2024, "city": "Budapest", "event_name": "Men 100m IM", "gender_label": "Men", "distance": 100, "stroke_label": "IM", "athlete_name": "No\u00e8 PONTI", "nation": "SUI", "swimtime_sec": 50.33, "swimtime_fmt": "50.33", "points": 938.0, "runner_up": "Bernhard REITSHAMMER", "runner_up_time": 51.11, "lead_over_2nd_sec": 0.78, "lead_over_2nd_pct": 1.55, "rest_mean_sec": 51.53, "rest_std_sec": 0.281, "field_breaker_z": 4.28}, {"year": 2016, "city": "Windsor", "event_name": "Men 50m Butterfly", "gender_label": "Men", "distance": 50, "stroke_label": "Butterfly", "athlete_name": "Chad LE CLOS", "nation": "RSA", "swimtime_sec": 21.98, "swimtime_fmt": "21.98", "points": 975.0, "runner_up": "Tom SHIELDS", "runner_up_time": 22.4, "lead_over_2nd_sec": 0.42, "lead_over_2nd_pct": 1.911, "rest_mean_sec": 22.59, "rest_std_sec": 0.144, "field_breaker_z": 4.225}], "hb_margins": [0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.02, 0.02, 0.02, 0.02, 0.02, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.04, 0.04, 0.04, 0.04, 0.04, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.06, 0.06, 0.06, 0.07, 0.07, 0.07, 0.07, 0.07, 0.07, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.08, 0.09, 0.1, 0.1, 0.1, 0.11, 0.11, 0.11, 0.11, 0.11, 0.12, 0.12, 0.12, 0.12, 0.12, 0.13, 0.13, 0.13, 0.13, 0.14, 0.14, 0.14, 0.15, 0.15, 0.16, 0.16, 0.16, 0.16, 0.17, 0.17, 0.17, 0.17, 0.18, 0.18, 0.19, 0.19, 0.19, 0.2, 0.2, 0.2, 0.2, 0.2, 0.21, 0.21, 0.23, 0.23, 0.24, 0.25, 0.25, 0.26, 0.27, 0.27, 0.27, 0.27, 0.28, 0.28, 0.29, 0.29, 0.3, 0.31, 0.31, 0.31, 0.32, 0.32, 0.33, 0.33, 0.33, 0.33, 0.35, 0.35, 0.35, 0.36, 0.37, 0.37, 0.38, 0.39, 0.4, 0.42, 0.44, 0.45, 0.47, 0.47, 0.47, 0.48, 0.48, 0.51, 0.51, 0.52, 0.53, 0.54, 0.56, 0.57, 0.58, 0.58, 0.59, 0.6, 0.61, 0.61, 0.62, 0.64, 0.66, 0.68, 0.68, 0.7, 0.7, 0.7, 0.73, 0.76, 0.77, 0.77, 0.78, 0.79, 0.8, 0.82, 0.82, 0.87, 0.88, 0.89, 0.93, 1.0, 1.0, 1.0, 1.06, 1.13, 1.15, 1.2, 1.21, 1.24, 1.26, 1.31, 1.32, 1.33, 1.33, 1.33, 1.33, 1.34, 1.35, 1.37, 1.39, 1.44, 1.44, 1.47, 1.48, 1.48], "hb_block": [{"year": 2016, "city": "Windsor", "event_name": "Men 100m Breaststroke", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Breaststroke", "bronze_athlete": "Fabio SCOZZOLI", "bronze_nation": "ITA", "bronze_time": 57.04, "bronze_rt": 0.62, "fourth_athlete": "Felipe FRANCA SILVA", "fourth_nation": "BRA", "fourth_time": 57.05, "fourth_rt": 0.66, "margin_sec": 0.01, "margin_pct": 0.0176, "rt_diff_sec": 0.04, "block_decided": true}, {"year": 2016, "city": "Windsor", "event_name": "Women 50m Backstroke", "gender_label": "Women", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "bronze_athlete": "Alexandra Margaret DE LOOF", "bronze_nation": "USA", "bronze_time": 26.14, "bronze_rt": 0.58, "fourth_athlete": "Mariia KAMENEVA", "fourth_nation": "RUS", "fourth_time": 26.15, "fourth_rt": 0.59, "margin_sec": 0.01, "margin_pct": 0.0387, "rt_diff_sec": 0.01, "block_decided": true}, {"year": 2016, "city": "Windsor", "event_name": "Women 100m Backstroke", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "bronze_athlete": "Georgia DAVIES", "bronze_nation": "GBR", "bronze_time": 56.45, "bronze_rt": 0.61, "fourth_athlete": "Emily SEEBOHM", "fourth_nation": "AUS", "fourth_time": 56.46, "fourth_rt": 0.68, "margin_sec": 0.01, "margin_pct": 0.018, "rt_diff_sec": 0.07, "block_decided": true}, {"year": 2018, "city": "Hangzhou", "event_name": "Men 50m Backstroke", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "bronze_athlete": "Shane RYAN", "bronze_nation": "IRL", "bronze_time": 22.76, "bronze_rt": 0.62, "fourth_athlete": "Kliment KOLESNIKOV", "fourth_nation": "RUS", "fourth_time": 22.77, "fourth_rt": 0.71, "margin_sec": 0.01, "margin_pct": 0.0443, "rt_diff_sec": 0.09, "block_decided": true}, {"year": 2022, "city": "Melbourne", "event_name": "Women 100m Breaststroke", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Breaststroke", "bronze_athlete": "Anna ELENDT", "bronze_nation": "GER", "bronze_time": 64.05, "bronze_rt": 0.69, "fourth_athlete": "Qianting TANG", "fourth_nation": "CHN", "fourth_time": 64.06, "fourth_rt": 0.7, "margin_sec": 0.01, "margin_pct": 0.016, "rt_diff_sec": 0.01, "block_decided": true}, {"year": 2018, "city": "Hangzhou", "event_name": "Women 50m Backstroke", "gender_label": "Women", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "bronze_athlete": "Holly BARRATT", "bronze_nation": "AUS", "bronze_time": 26.04, "bronze_rt": 0.55, "fourth_athlete": "Yuanhui FU", "fourth_nation": "CHN", "fourth_time": 26.06, "fourth_rt": 0.59, "margin_sec": 0.02, "margin_pct": 0.0773, "rt_diff_sec": 0.04, "block_decided": true}, {"year": 2026, "city": "Beijing", "event_name": "Men 100m Freestyle", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "bronze_athlete": "Flynn SOUTHAM", "bronze_nation": "AUS", "bronze_time": 45.08, "bronze_rt": 0.61, "fourth_athlete": "Chris GUILIANO", "fourth_nation": "USA", "fourth_time": 45.1, "fourth_rt": 0.64, "margin_sec": 0.02, "margin_pct": 0.0448, "rt_diff_sec": 0.03, "block_decided": true}, {"year": 2018, "city": "Hangzhou", "event_name": "Men 50m Butterfly", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Butterfly", "bronze_athlete": "Dylan CARTER", "bronze_nation": "TTO", "bronze_time": 22.38, "bronze_rt": 0.59, "fourth_athlete": "Marius KUSCH", "fourth_nation": "GER", "fourth_time": 22.4, "fourth_rt": 0.66, "margin_sec": 0.02, "margin_pct": 0.0917, "rt_diff_sec": 0.07, "block_decided": true}, {"year": 2016, "city": "Windsor", "event_name": "Men 200m IM", "gender_label": "Men", "distance": 200, "distance_tier": "Middle (200m)", "stroke_label": "IM", "bronze_athlete": "Daiya SETO", "bronze_nation": "JPN", "bronze_time": 112.89, "bronze_rt": 0.61, "fourth_athlete": "Josh PRENOT", "fourth_nation": "USA", "fourth_time": 112.91, "fourth_rt": 0.72, "margin_sec": 0.02, "margin_pct": 0.0179, "rt_diff_sec": 0.11, "block_decided": true}, {"year": 2024, "city": "Budapest", "event_name": "Men 100m IM", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "IM", "bronze_athlete": "Caio PUMPUTIS", "bronze_nation": "BRA", "bronze_time": 51.35, "bronze_rt": 0.62, "fourth_athlete": "Michael ANDREW", "fourth_nation": "USA", "fourth_time": 51.37, "fourth_rt": 0.67, "margin_sec": 0.02, "margin_pct": 0.0397, "rt_diff_sec": 0.05, "block_decided": true}, {"year": 2018, "city": "Hangzhou", "event_name": "Men 100m Freestyle", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "bronze_athlete": "Chad LE CLOS", "bronze_nation": "RSA", "bronze_time": 45.89, "bronze_rt": 0.62, "fourth_athlete": "Vladislav GRINEV", "fourth_nation": "RUS", "fourth_time": 45.92, "fourth_rt": 0.65, "margin_sec": 0.03, "margin_pct": 0.0658, "rt_diff_sec": 0.03, "block_decided": true}, {"year": 2024, "city": "Budapest", "event_name": "Men 100m Backstroke", "gender_label": "Men", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "bronze_athlete": "Kacper STOKOWSKI", "bronze_nation": "POL", "bronze_time": 49.16, "bronze_rt": 0.58, "fourth_athlete": "Pavel SAMUSENKO", "fourth_nation": "AQU", "fourth_time": 49.2, "fourth_rt": 0.82, "margin_sec": 0.04, "margin_pct": 0.082, "rt_diff_sec": 0.24, "block_decided": true}, {"year": 2026, "city": "Beijing", "event_name": "Women 50m Breaststroke", "gender_label": "Women", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Breaststroke", "bronze_athlete": "Ruta MEILUTYTE", "bronze_nation": "LTU", "bronze_time": 29.02, "bronze_rt": 0.58, "fourth_athlete": "Benedetta PILATO", "fourth_nation": "ITA", "fourth_time": 29.06, "fourth_rt": 0.65, "margin_sec": 0.04, "margin_pct": 0.1399, "rt_diff_sec": 0.07, "block_decided": true}, {"year": 2018, "city": "Hangzhou", "event_name": "Men 50m Freestyle", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "bronze_athlete": "Bradley TANDY", "bronze_nation": "RSA", "bronze_time": 20.94, "bronze_rt": 0.6, "fourth_athlete": "Simonas BILIS", "fourth_nation": "LTU", "fourth_time": 20.99, "fourth_rt": 0.68, "margin_sec": 0.05, "margin_pct": 0.2459, "rt_diff_sec": 0.08, "block_decided": true}, {"year": 2026, "city": "Beijing", "event_name": "Men 50m Backstroke", "gender_label": "Men", "distance": 50, "distance_tier": "Sprint (50-100m)", "stroke_label": "Backstroke", "bronze_athlete": "Jiayu XU", "bronze_nation": "CHN", "bronze_time": 22.27, "bronze_rt": 0.53, "fourth_athlete": "Kliment KOLESNIKOV", "fourth_nation": "RUS", "fourth_time": 22.33, "fourth_rt": 0.64, "margin_sec": 0.06, "margin_pct": 0.2725, "rt_diff_sec": 0.11, "block_decided": true}, {"year": 2021, "city": "Abu Dhabi", "event_name": "Women 100m Freestyle", "gender_label": "Women", "distance": 100, "distance_tier": "Sprint (50-100m)", "stroke_label": "Freestyle", "bronze_athlete": "Abbey WEITZEIL", "bronze_nation": "USA", "bronze_time": 51.64, "bronze_rt": 0.63, "fourth_athlete": "Katarzyna WASICK", "fourth_nation": "POL", "fourth_time": 51.71, "fourth_rt": 0.7, "margin_sec": 0.07, "margin_pct": 0.1373, "rt_diff_sec": 0.07, "block_decided": true}], "age_ov": [{"year": 2016, "city": "Windsor", "n_finalists": 271, "mean_age": 23.43, "median_age": 23.22, "gold_mean_age": 25.32, "pct_under_20": 13.28, "pct_25_plus": 29.89}, {"year": 2018, "city": "Hangzhou", "n_finalists": 270, "mean_age": 24.4, "median_age": 24.28, "gold_mean_age": 25.4, "pct_under_20": 13.33, "pct_25_plus": 41.85}, {"year": 2021, "city": "Abu Dhabi", "n_finalists": 272, "mean_age": 24.15, "median_age": 23.61, "gold_mean_age": 24.64, "pct_under_20": 16.18, "pct_25_plus": 40.44}, {"year": 2022, "city": "Melbourne", "n_finalists": 285, "mean_age": 23.97, "median_age": 23.58, "gold_mean_age": 25.16, "pct_under_20": 14.74, "pct_25_plus": 38.95}, {"year": 2024, "city": "Budapest", "n_finalists": 288, "mean_age": 23.56, "median_age": 23.15, "gold_mean_age": 22.27, "pct_under_20": 14.93, "pct_25_plus": 31.6}, {"year": 2026, "city": "Beijing", "n_finalists": 288, "mean_age": 24.0, "median_age": 23.88, "gold_mean_age": 24.0, "pct_under_20": 12.15, "pct_25_plus": 37.15}], "age_tier": [{"distance_tier": "Distance (400-1500m)", "gender_label": "Men", "n": 168, "mean_age": 23.48, "median_age": 23.2, "gold_mean_age": 24.27}, {"distance_tier": "Distance (400-1500m)", "gender_label": "Women", "n": 166, "mean_age": 22.51, "median_age": 22.74, "gold_mean_age": 22.22}, {"distance_tier": "Middle (200m)", "gender_label": "Men", "n": 239, "mean_age": 23.79, "median_age": 23.45, "gold_mean_age": 24.15}, {"distance_tier": "Middle (200m)", "gender_label": "Women", "n": 240, "mean_age": 23.13, "median_age": 23.0, "gold_mean_age": 24.15}, {"distance_tier": "Sprint (50-100m)", "gender_label": "Men", "n": 430, "mean_age": 24.85, "median_age": 24.47, "gold_mean_age": 25.75}, {"distance_tier": "Sprint (50-100m)", "gender_label": "Women", "n": 431, "mean_age": 24.2, "median_age": 23.87, "gold_mean_age": 24.42}], "nat_yr": [{"year": 2016, "city": "Windsor", "unique_finalist_nations": 34, "unique_medalist_nations": 22, "unique_gold_nations": 16, "hhi_medals": 903.5, "hhi_finalists": 697.6, "top3_medal_share_pct": 42.2, "top_nation": "USA", "top_nation_medals": 21, "total_medals": 102}, {"year": 2018, "city": "Hangzhou", "unique_finalist_nations": 35, "unique_medalist_nations": 23, "unique_gold_nations": 12, "hhi_medals": 1035.5, "hhi_finalists": 739.4, "top3_medal_share_pct": 42.3, "top_nation": "USA", "top_nation_medals": 26, "total_medals": 104}, {"year": 2021, "city": "Abu Dhabi", "unique_finalist_nations": 44, "unique_medalist_nations": 28, "unique_gold_nations": 17, "hhi_medals": 890.0, "hhi_finalists": 623.4, "top3_medal_share_pct": 42.2, "top_nation": "USA", "top_nation_medals": 21, "total_medals": 102}, {"year": 2022, "city": "Melbourne", "unique_finalist_nations": 37, "unique_medalist_nations": 24, "unique_gold_nations": 12, "hhi_medals": 1061.4, "hhi_finalists": 735.1, "top3_medal_share_pct": 46.8, "top_nation": "USA", "top_nation_medals": 26, "total_medals": 109}, {"year": 2024, "city": "Budapest", "unique_finalist_nations": 36, "unique_medalist_nations": 25, "unique_gold_nations": 13, "hhi_medals": 1191.7, "hhi_finalists": 699.7, "top3_medal_share_pct": 47.2, "top_nation": "USA", "top_nation_medals": 31, "total_medals": 108}, {"year": 2026, "city": "Beijing", "unique_finalist_nations": 39, "unique_medalist_nations": 24, "unique_gold_nations": 9, "hhi_medals": 1241.4, "hhi_finalists": 764.1, "top3_medal_share_pct": 50.9, "top_nation": "USA", "top_nation_medals": 30, "total_medals": 108}], "nat_mat": [{"nation": "USA", "2016": 21, "2018": 26, "2021": 21, "2022": 26, "2024": 31, "2026": 30, "Total": 155}, {"nation": "AUS", "2016": 8, "2018": 10, "2021": 0, "2022": 15, "2024": 9, "2026": 12, "Total": 54}, {"nation": "ITA", "2016": 4, "2018": 5, "2021": 11, "2022": 10, "2024": 5, "2026": 8, "Total": 43}, {"nation": "CAN", "2016": 4, "2018": 0, "2021": 11, "2022": 10, "2024": 11, "2026": 3, "Total": 39}, {"nation": "CHN", "2016": 3, "2018": 8, "2021": 5, "2022": 2, "2024": 4, "2026": 13, "Total": 35}, {"nation": "JPN", "2016": 11, "2018": 6, "2021": 2, "2022": 6, "2024": 1, "2026": 1, "Total": 27}, {"nation": "HUN", "2016": 11, "2018": 5, "2021": 0, "2022": 1, "2024": 3, "2026": 4, "Total": 24}, {"nation": "RUS", "2016": 7, "2018": 7, "2021": 0, "2022": 0, "2024": 0, "2026": 9, "Total": 23}, {"nation": "NED", "2016": 3, "2018": 6, "2021": 3, "2022": 5, "2024": 2, "2026": 4, "Total": 23}, {"nation": "RSA", "2016": 5, "2018": 7, "2021": 2, "2022": 5, "2024": 0, "2026": 2, "Total": 21}], "fly": [{"gender": "Women", "leg_distance": 50, "n_flat": 32, "n_flying": 96, "mean_flat_sec": 24.277, "mean_flying_sec": 24.002, "mean_anchor_sec": 24.011, "flying_advantage_sec": 0.275, "anchor_advantage_sec": 0.266}, {"gender": "Women", "leg_distance": 100, "n_flat": 47, "n_flying": 141, "mean_flat_sec": 52.75, "mean_flying_sec": 52.622, "mean_anchor_sec": 52.478, "flying_advantage_sec": 0.128, "anchor_advantage_sec": 0.272}, {"gender": "Women", "leg_distance": 200, "n_flat": 48, "n_flying": 144, "mean_flat_sec": 114.979, "mean_flying_sec": 115.313, "mean_anchor_sec": 115.414, "flying_advantage_sec": -0.334, "anchor_advantage_sec": -0.435}, {"gender": "Men", "leg_distance": 50, "n_flat": 31, "n_flying": 93, "mean_flat_sec": 21.415, "mean_flying_sec": 21.084, "mean_anchor_sec": 21.172, "flying_advantage_sec": 0.331, "anchor_advantage_sec": 0.244}, {"gender": "Men", "leg_distance": 100, "n_flat": 47, "n_flying": 141, "mean_flat_sec": 46.66, "mean_flying_sec": 46.524, "mean_anchor_sec": 46.493, "flying_advantage_sec": 0.136, "anchor_advantage_sec": 0.167}, {"gender": "Men", "leg_distance": 200, "n_flat": 48, "n_flying": 144, "mean_flat_sec": 102.82, "mean_flying_sec": 103.184, "mean_anchor_sec": 103.265, "flying_advantage_sec": -0.364, "anchor_advantage_sec": -0.445}], "exch": [{"year": 2016, "city": "Windsor", "n_exchanges": 276, "mean_rt": 0.227, "median_rt": 0.22, "pct_gambler_under_010": 8.333, "pct_negative_legal": 0.0, "min_rt": 0.0}, {"year": 2018, "city": "Hangzhou", "n_exchanges": 285, "mean_rt": 0.235, "median_rt": 0.23, "pct_gambler_under_010": 7.719, "pct_negative_legal": 0.0, "min_rt": 0.0}, {"year": 2021, "city": "Abu Dhabi", "n_exchanges": 282, "mean_rt": 0.25, "median_rt": 0.24, "pct_gambler_under_010": 5.674, "pct_negative_legal": 1.064, "min_rt": -0.03}, {"year": 2022, "city": "Melbourne", "n_exchanges": 279, "mean_rt": 0.235, "median_rt": 0.22, "pct_gambler_under_010": 6.81, "pct_negative_legal": 0.0, "min_rt": 0.0}, {"year": 2024, "city": "Budapest", "n_exchanges": 216, "mean_rt": 0.244, "median_rt": 0.24, "pct_gambler_under_010": 10.648, "pct_negative_legal": 0.926, "min_rt": -0.02}, {"year": 2026, "city": "Beijing", "n_exchanges": 213, "mean_rt": 0.224, "median_rt": 0.22, "pct_gambler_under_010": 9.39, "pct_negative_legal": 1.408, "min_rt": -0.03}]};
+    const BG = '#FFFFFF';
+    const NAVY = '#0F2942';
+    const TEAL = '#1F7A8C';
+    const CORAL = '#E05A47';
+    const GOLD = '#C8963E';
+    const SLATE = '#5C6F82';
+    const GRID = '#ECE8E1';
+
+    const baseLayout = {
+      paper_bgcolor: BG,
+      plot_bgcolor: BG,
+      font: { family: 'Inter, Segoe UI, sans-serif', color: NAVY, size: 12 },
+      margin: { t: 16, r: 24, b: 44, l: 54 },
+      xaxis: { gridcolor: GRID, zerolinecolor: NAVY },
+      yaxis: { gridcolor: GRID, zerolinecolor: NAVY },
+    };
+
+    function fmtTime(s) {
+      if (s >= 60) {
+        const m = Math.floor(s / 60);
+        const rem = (s - m * 60).toFixed(2).padStart(5, '0');
+        return `${m}:${rem}`;
+      }
+      return s.toFixed(2);
+    }
+
+    // 1. Interactive Speed Inflation Explorer
+    function renderSpeed() {
+      const gF = document.getElementById('genderFilter').value;
+      const sF = document.getElementById('strokeFilter').value;
+      let rows = D.speed.filter(r => (gF === 'ALL' || r.gender_label === gF) && (sF === 'ALL' || r.stroke_label === sF));
+      rows = rows.slice().reverse();
+
+      const colors = rows.map(r => r.t16_gold_place_in_2026 >= 9 ? CORAL : (r.t16_gold_place_in_2026 === 1 ? GOLD : TEAL));
+      const hover = rows.map(r =>
+        `<b>${r.event_name}</b><br>` +
+        `2016 Gold: ${r.winner_2016} (${r.nation_2016}) — <b>${fmtTime(r.t16_gold)}</b><br>` +
+        `2026 Gold: ${r.winner_2026} (${r.nation_2026}) — <b>${fmtTime(r.t26_gold)}</b><br>` +
+        `Speed Gain: <b>${r.gold_gain_pct > 0 ? '+' : ''}${r.gold_gain_pct.toFixed(2)}%</b><br>` +
+        `2016 Gold finishes <b>${r.t16_gold_place_in_2026 >= 9 ? 'Outside Top 8 (#9+)' : '#' + r.t16_gold_place_in_2026}</b> in 2026`
+      );
+
+      Plotly.newPlot('plot-speed', [{
+        type: 'bar',
+        orientation: 'h',
+        y: rows.map(r => r.event_name),
+        x: rows.map(r => r.gold_gain_pct),
+        marker: { color: colors },
+        text: rows.map(r => `${r.gold_gain_pct > 0 ? '+' : ''}${r.gold_gain_pct.toFixed(2)}%`),
+        textposition: 'outside',
+        hovertext: hover,
+        hoverinfo: 'text',
+      }], {
+        ...baseLayout,
+        margin: { t: 10, r: 64, b: 44, l: 185 },
+        xaxis: { title: 'Gold-Medal Speed Gain 2016 → 2026 (%)', gridcolor: GRID, range: [-0.8, 5.5] },
+        yaxis: { automargin: true, gridcolor: 'transparent' },
+      }, { responsive: true, displayModeBar: false });
+    }
+    document.getElementById('genderFilter').addEventListener('change', renderSpeed);
+    document.getElementById('strokeFilter').addEventListener('change', renderSpeed);
+    renderSpeed();
+
+    // 2A. Yearly Speed Index
+    Plotly.newPlot('plot-yearly-speed', [
+      {
+        x: D.yearly_speed.map(r => `${r.year} ${r.city}`),
+        y: D.yearly_speed.map(r => r.avg_gold_gain_vs_2016_pct),
+        name: 'Gold Medalist',
+        mode: 'lines+markers',
+        line: { color: GOLD, width: 3 },
+        marker: { size: 8 },
+      },
+      {
+        x: D.yearly_speed.map(r => `${r.year} ${r.city}`),
+        y: D.yearly_speed.map(r => r.avg_median_gain_vs_2016_pct),
+        name: 'Median Finalist',
+        mode: 'lines+markers',
+        line: { color: NAVY, width: 2.5 },
+        marker: { size: 7, symbol: 'square' },
+      }
+    ], {
+      ...baseLayout,
+      yaxis: { title: 'Speed Gain vs. 2016 (%)', gridcolor: GRID },
+      legend: { orientation: 'h', y: 1.12 },
+    }, { responsive: true, displayModeBar: false });
+
+    // 2B. Compression
+    Plotly.newPlot('plot-comp', [
+      {
+        x: D.comp_yr.map(r => `${r.year} ${r.city}`),
+        y: D.comp_yr.map(r => r.med_fci),
+        name: '1st–8th Spread (FCI %)',
+        mode: 'lines+markers',
+        line: { color: CORAL, width: 3 },
+        marker: { size: 8 },
+      },
+      {
+        x: D.comp_yr.map(r => `${r.year} ${r.city}`),
+        y: D.comp_yr.map(r => r.med_pod),
+        name: '1st–3rd Podium Spread (%)',
+        mode: 'lines+markers',
+        line: { color: TEAL, width: 2.5 },
+        marker: { size: 7, symbol: 'diamond' },
+      }
+    ], {
+      ...baseLayout,
+      yaxis: { title: 'Median % Spread Over Gold', gridcolor: GRID },
+      legend: { orientation: 'h', y: 1.12 },
+    }, { responsive: true, displayModeBar: false });
+
+    // 3. Field-Breaker Top 15
+    const fb = D.fb_top15.slice().reverse();
+    Plotly.newPlot('plot-fb', [{
+      type: 'bar',
+      orientation: 'h',
+      y: fb.map(r => `${r.athlete_name} (${r.year} ${r.event_name.replace('Women ','W ').replace('Men ','M ')})`),
+      x: fb.map(r => r.field_breaker_z),
+      marker: { color: fb.map(r => r.gender_label === 'Men' ? TEAL : CORAL) },
+      text: fb.map(r => `Z=${r.field_breaker_z.toFixed(2)} (${r.swimtime_fmt})`),
+      textposition: 'outside',
+      hovertext: fb.map(r =>
+        `<b>${r.athlete_name} (${r.nation})</b><br>${r.year} ${r.city} — ${r.event_name}<br>` +
+        `Time: <b>${r.swimtime_fmt}</b> (+${r.lead_over_2nd_sec.toFixed(2)}s over ${r.runner_up})<br>` +
+        `Field-Breaker Z-Score: <b>${r.field_breaker_z.toFixed(2)}</b>`
+      ),
+      hoverinfo: 'text',
+    }], {
+      ...baseLayout,
+      margin: { t: 10, r: 120, b: 44, l: 275 },
+      xaxis: { title: 'Field-Breaker Z-Score (SDs ahead of places 2–8 mean)', range: [0, 9.2], gridcolor: GRID },
+      yaxis: { gridcolor: 'transparent' },
+    }, { responsive: true, displayModeBar: false });
+
+    // 4. Block-Decided Table
+    const tbody = document.querySelector('#block-table tbody');
+    D.hb_block.forEach(r => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td><strong>${r.year}</strong></td>
+        <td>${r.event_name}</td>
+        <td>${r.bronze_athlete} (${r.bronze_nation}) · <span style="color:${SLATE}">RT ${r.bronze_rt.toFixed(2)}s</span></td>
+        <td><strong>${r.fourth_athlete}</strong> (${r.fourth_nation}) · <span style="color:${CORAL}">RT ${r.fourth_rt.toFixed(2)}s</span></td>
+        <td><span class="badge badge-coral">+${r.margin_sec.toFixed(2)}s</span></td>
+        <td><span class="badge badge-teal">+${r.rt_diff_sec.toFixed(2)}s slower RT</span></td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    // 5A. Age Trajectory
+    Plotly.newPlot('plot-age', [
+      {
+        x: D.age_ov.map(r => `${r.year} ${r.city}`),
+        y: D.age_ov.map(r => r.gold_mean_age),
+        name: 'Gold Medalists',
+        mode: 'lines+markers',
+        line: { color: GOLD, width: 3 },
+        marker: { size: 8, symbol: 'diamond' },
+      },
+      {
+        x: D.age_ov.map(r => `${r.year} ${r.city}`),
+        y: D.age_ov.map(r => r.mean_age),
+        name: 'All Top-8 Finalists',
+        mode: 'lines+markers',
+        line: { color: NAVY, width: 2.5 },
+        marker: { size: 7 },
+      }
+    ], {
+      ...baseLayout,
+      yaxis: { title: 'Mean Age (Years)', range: [21.5, 26.2], gridcolor: GRID },
+      legend: { orientation: 'h', y: 1.12 },
+    }, { responsive: true, displayModeBar: false });
+
+    // 5B. Nation HHI
+    Plotly.newPlot('plot-hhi', [
+      {
+        type: 'bar',
+        x: D.nat_yr.map(r => `${r.year} ${r.city}`),
+        y: D.nat_yr.map(r => r.hhi_medals),
+        name: 'Medal HHI',
+        marker: { color: 'rgba(31,122,140,0.28)' },
+        text: D.nat_yr.map(r => `Top-3: ${r.top3_medal_share_pct}%`),
+        textposition: 'inside',
+      },
+      {
+        x: D.nat_yr.map(r => `${r.year} ${r.city}`),
+        y: D.nat_yr.map(r => r.hhi_medals),
+        name: 'HHI Trend',
+        mode: 'lines+markers',
+        line: { color: NAVY, width: 3 },
+        marker: { size: 8 },
+      }
+    ], {
+      ...baseLayout,
+      yaxis: { title: 'Medal Concentration (HHI)', range: [0, 1450], gridcolor: GRID },
+      showlegend: false,
+    }, { responsive: true, displayModeBar: false });
+
+    // 6. Relay Flying Advantage
+    const dists = [50, 100, 200];
+    const mFly = dists.map(d => D.fly.find(r => r.gender === 'Men' && r.leg_distance === d).flying_advantage_sec);
+    const wFly = dists.map(d => D.fly.find(r => r.gender === 'Women' && r.leg_distance === d).flying_advantage_sec);
+    Plotly.newPlot('plot-relay', [
+      {
+        type: 'bar',
+        name: "Men's Free Relays",
+        x: ['4×50m Free', '4×100m Free', '4×200m Free'],
+        y: mFly,
+        marker: { color: TEAL },
+        text: mFly.map(v => `${v > 0 ? '+' : ''}${v.toFixed(2)}s`),
+        textposition: 'outside',
+      },
+      {
+        type: 'bar',
+        name: "Women's Free Relays",
+        x: ['4×50m Free', '4×100m Free', '4×200m Free'],
+        y: wFly,
+        marker: { color: CORAL },
+        text: wFly.map(v => `${v > 0 ? '+' : ''}${v.toFixed(2)}s`),
+        textposition: 'outside',
+      }
+    ], {
+      ...baseLayout,
+      barmode: 'group',
+      yaxis: { title: 'Flat Leadoff − Flying Legs (sec)', range: [-0.5, 0.45], gridcolor: GRID },
+      legend: { orientation: 'h', y: 1.12 },
+    }, { responsive: true, displayModeBar: false });
+  </script>
+</body>
+</html>
