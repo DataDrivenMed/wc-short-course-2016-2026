@@ -1,5 +1,7 @@
 # A Decade at 25 Meters: World Short-Course Swimming Finals (2016–2026)
 
+**[Live Interactive Portfolio → https://datadrivenmed.github.io/wc-short-course-2016-2026/](https://datadrivenmed.github.io/wc-short-course-2016-2026/)**
+
 An end-to-end sports analytics & data journalism case study examining **210 individual championship finals**, **1,674 Top-8 finishes**, and **66 relay finals (2,116 legs)** across six consecutive World Aquatics Short-Course Championships: **Windsor 2016, Hangzhou 2018, Abu Dhabi 2021, Melbourne 2022, Budapest 2024, and Beijing 2026**.
 
 ![The Time-Travel Test](outputs/charts/01_speed_inflation_time_travel.png)

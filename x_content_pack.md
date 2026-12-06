@@ -115,7 +115,7 @@
 
 > 9/ One last Beijing 2026 quirk: across 32 ten-lane individual finals, swimmers in Lanes 0 & 9 made 65 starts and won ZERO medals.
 >
-> Full interactive case study, methodology, and reproducible Python code are live on my portfolio: [INSERT PORTFOLIO LINK]
+> Full interactive case study, methodology, and reproducible Python code are live here: https://datadrivenmed.github.io/wc-short-course-2016-2026/
 >
 > Which stat surprised you most — Katinka's lone holdout, the 16 block-decided bronzes, or the 4×200 leadoff paradox? #Swimming #WorldAquatics #Beijing2026
 

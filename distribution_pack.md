@@ -26,7 +26,8 @@
 > #SportsAnalytics #DataVisualization #Swimming #DataJournalism #Python #WorldAquatics
 
 ### First Comment (Post immediately after publishing)
-> Full Substack deep-dive + interactive charts + reproducible Python methodology here: [INSERT SUBSTACK LINK]
+> Interactive portfolio + full methodology & Python code: https://datadrivenmed.github.io/wc-short-course-2016-2026/
+> Full Substack deep-dive: [INSERT SUBSTACK LINK]
 >
 > (Bonus stat from Beijing 2026's 10-lane experiment: across 65 starts from Lanes 0 and 9, zero swimmers reached the podium.)
 
@@ -52,7 +53,7 @@
 > - **Block-Decided Bronze Medals:** Across 204 finals, **16 bronze medals (15.2% in 50m sprints)** were lost purely on reaction time, including Chris Guiliano in the 2026 Men's 100m Free (missed bronze by 0.02s with a 0.03s slower RT).
 > - **The 4×200m Relay Paradox:** Flying starts buy +0.33s in 4×50 Free, but in 4×200 Free flying legs average 0.35s *slower* than Leg 1 due to leadoff stacking.
 >
-> I've attached two of the 8 editorial charts, and the full piece is live on my Substack here: **[INSERT SUBSTACK LINK]**.
+> I've attached two of the 8 editorial charts, and the live interactive case study is up here: **https://datadrivenmed.github.io/wc-short-course-2016-2026/** (and on Substack here: **[INSERT SUBSTACK LINK]**).
 >
 > I'd love to share this as a "By The Numbers" feature or let your team cite/embed any of the charts with credit. Happy to send over the full high-res chart set or underlying CSVs if helpful!
 >
